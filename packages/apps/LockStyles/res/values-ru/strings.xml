@@ -19,6 +19,10 @@
     <string name="credits_singularity">Настройки экрана блокировки из Singularity</string>
     <string name="credits_ax_blur">Материал размытия стекла из ax_blur (AxionOS)</string>
     <string name="clock_font_default">По умолчанию</string>
+    <string name="clock_digit_alignment_title">Выравнивание цифр</string>
+    <string name="clock_digit_alignment_font">Интервал шрифта</string>
+    <string name="clock_digit_alignment_center">По центру</string>
+    <string name="clock_digit_alignment_edges">Фиксированные внешние края</string>
     <string name="depthwall_extract_unavailable">Инструмент извлечения объектов в настройках недоступен</string>
     <string name="depthwall_subject_save_failed">Не удалось сохранить изображение объекта. Предыдущее изображение осталось без изменений.</string>
     <string name="depthwall_apply_failed">Обои применены, но извлечение глубины не завершилось. Повторите попытку в настройках обоев глубины.</string>
@@ -28,6 +32,9 @@
     <string name="custom_clock_rotation_title">Поворот часов</string>
     <string name="clock_tilt_x_title">Наклон вокруг горизонтальной оси</string>
     <string name="clock_tilt_y_title">Наклон вокруг вертикальной оси</string>
+    <string name="clock_parallax_title">3D-параллакс</string>
+    <string name="clock_parallax_summary">Плавно наклонять часы при движении телефона. Отключено на Always On Display.</string>
+    <string name="clock_parallax_intensity_title">Интенсивность 3D-наклона</string>
     <string name="lock_screen_custom_clock_hyper_blur_title">Смешение цветов размытия</string>
     <string name="gallery_clock_colour_hex">HEX-код цвета (RRGGBB или AARRGGBB)</string>
     <string name="depthwall_extracting_toast">Извлечение объекта с обоев…</string>

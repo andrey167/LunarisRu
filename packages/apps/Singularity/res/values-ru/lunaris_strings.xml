@@ -70,6 +70,8 @@
     <string name="themes_udfps_icon_summary">Установить стиль значка подэкранного сканера отпечатков</string>
     <string name="themes_udfps_animation_title">Анимация UDFPS</string>
     <string name="themes_udfps_animation_summary">Установить стиль анимации сканера отпечатков</string>
+    <string name="dialog_blur_title">Размытие диалоговых окон и всплывающих сообщений</string>
+    <string name="dialog_blur_summary">Размывать фон системных диалоговых окон и всплывающих сообщений</string>
     <string name="udfps_animation_offset_title">Смещение анимации UDFPS</string>
     <string name="udfps_animation_offset_summary">Регулировка вертикального положения анимации сканера отпечатков</string>
     <string name="udfps_animation_size_title">Размер анимации UDFPS</string>
@@ -285,7 +287,15 @@
 
     <!-- Lockscreen categories -->
     <string name="lockscreen_interface_category">Интерфейс</string>
+    <string name="lockscreen_dark_status_bar_title">Тёмная строка состояния</string>
+<string name="lockscreen_dark_status_bar_summary">Всегда использовать тёмные значки строки состояния на экране блокировки</string>
 
+    <!-- Lockscreen lock icon -->
+    <string name="lockscreen_hide_lock_icon_title">Скрыть значок блокировки</string>
+    <string name="lockscreen_hide_lock_icon_summary">Скрывать значки блокировки и разблокировки на экране блокировки, оставляя видимым значок сканера отпечатков пальцев</string>
+    <string name="lockscreen_lock_icon_top_title">Значок блокировки вверху</string>
+    <string name="lockscreen_lock_icon_top_summary">Отображать значок блокировки в верхней части экрана блокировки. Разблокировка по лицу имеет приоритет при активном использовании.</string>
+    
     <!-- Lockscreen battery info indicator -->
     <string name="lockscreen_battery_info_title">Информация о батарее</string>
     <string name="lockscreen_battery_info_summary">Отображать информацию о батарее во время зарядки</string>
@@ -888,6 +898,24 @@
     <!-- Less boring heads up -->
     <string name="less_boring_heads_up_title">Меньше раздражения</string>
     <string name="less_boring_heads_up_summary">Показывать всплывающие уведомления только для будильника, звонилки и мессенджеров</string>
+    <string name="heads_up_liquid_island_title">Жидкий островок</string>
+    <string name="heads_up_liquid_island_summary">Показывать всплывающие уведомления в виде капсулы, плавно выходящей из выреза камеры</string>
+    <string name="heads_up_liquid_island_main_switch_title">Использовать жидкий островок</string>
+    <string name="heads_up_liquid_island_style_title">Фон</string>
+    <string name="heads_up_liquid_island_style_blur">Размытие</string>
+    <string name="heads_up_liquid_island_style_dark">Тёмная поверхность</string>
+    <string name="heads_up_liquid_island_style_app_icon">Цвет значка приложения</string>
+    <string name="heads_up_liquid_island_timeout_title">Автоскрытие</string>
+    <string name="heads_up_liquid_island_timeout_default">По умолчанию</string>
+    <string name="heads_up_liquid_island_timeout_2">2 секунды</string>
+    <string name="heads_up_liquid_island_timeout_3">3 секунды</string>
+    <string name="heads_up_liquid_island_timeout_5">5 секунд</string>
+    <string name="heads_up_liquid_island_timeout_7">7 секунд</string>
+    <string name="heads_up_liquid_island_timeout_10">10 секунд</string>
+    <string name="heads_up_liquid_island_timeout_never">Никогда</string>
+    <string name="heads_up_liquid_island_hide_gaming_title">Скрывать в GameSpace</string>
+    <string name="heads_up_liquid_island_hide_gaming_summary">Использовать обычные всплывающие уведомления во время активного сеанса GameSpace</string>
+    <string name="heads_up_liquid_island_footer">Нажмите на капсулу, чтобы развернуть её, или нажмите и удерживайте, чтобы открыть приложение. Потяните вниз, чтобы развернуть, вверх — чтобы убрать обратно в вырез, или смахните развёрнутую карточку вбок, чтобы скрыть. При скрытии островка уведомление остаётся в шторке.</string>
 
     <!-- Notifications while screen on -->
     <string name="notification_sound_vib_screen_on_title">Громкие уведомления</string>
@@ -932,9 +960,22 @@
 
     <!-- Screen Off animation -->
     <string name="screen_off_animation_title">Анимация выключения экрана</string>
-    <string name="screen_off_animation_default">По умолчанию</string>
+    <string name="screen_off_animation_colorfade">Плавное затухание</string>
     <string name="screen_off_animation_crt">CRT (Старый телевизор)</string>
     <string name="screen_off_animation_scale">Масштабирование</string>
+    <string name="screen_off_animation_iris">Диафрагма</string>
+    <string name="screen_off_animation_desaturate">Обесцвечивание</string>
+    <string name="screen_off_animation_shutter">Шторка</string>
+    <string name="screen_off_animation_blackhole">Чёрная дыра</string>
+    <string name="screen_off_animation_burn">Выгорание</string>
+    <string name="screen_off_animation_particle">Частицы</string>
+    <string name="screen_off_animation_shatter">Осколки</string>
+    <string name="screen_off_animation_neon">Неон</string>
+    <string name="screen_off_animation_halftone">Полутон</string>
+    <string name="screen_off_animation_flash">Вспышка</string>
+    <string name="screen_off_animation_thermal">Тепловизор</string>
+    <string name="screen_off_animation_peel">Отклеивание</string>
+    <string name="screen_off_animation_ripple">Рябь</string>
 
     <!-- Fingerprint authentication vibration -->
     <string name="fp_success_vibrate_title">Вибрация при успешном распознавании отпечатка</string>
@@ -1199,6 +1240,8 @@
     <string name="volume_panel_category">Панель громкости</string>
     <string name="volume_dialog_timeout_title">Тайм-аут панели громкости</string>
     <string name="volume_panel_on_left_title">Панель громкости слева</string>
+    <string name="volume_panel_vertical_position_title">Вертикальное положение панели громкости</string>
+    <string name="volume_panel_vertical_position_summary">Меньшие значения смещают панель вверх, большие — вниз.</string>
     <string name="volume_dialog_haptic_feedback_title">Виброотклик панели громкости</string>
 
     <!-- Face Unlock -->
@@ -1430,6 +1473,21 @@
     <string name="adaptive_playback_summary">Приостанавливать воспроизведение при отключении звука и возобновлять при увеличении громкости в течение заданного времени</string>
     <string name="adaptive_playback_intro_text">Автоматически приостанавливает медиа при выключении звука и возобновляет при его возврате в течение установленного времени</string>
     <string name="adaptive_playback_timeout_title">Тайм-аут воспроизведения</string>
+    <string name="adaptive_playback_enabled">Использовать адаптивное воспроизведение</string>
+    <string name="adaptive_playback_timeout_none">Без ограничения времени</string>
+    <string name="adaptive_playback_timeout_none_summary">Включено (без ограничения времени)</string>
+    <string name="adaptive_playback_timeout_30_secs">30 секунд</string>
+    <string name="adaptive_playback_timeout_30_secs_summary">Включено (30 секунд)</string>
+    <string name="adaptive_playback_timeout_1_min">1 минута</string>
+    <string name="adaptive_playback_timeout_1_min_summary">Включено (1 минута)</string>
+    <string name="adaptive_playback_timeout_2_min">2 минуты</string>
+    <string name="adaptive_playback_timeout_2_min_summary">Включено (2 минуты)</string>
+    <string name="adaptive_playback_timeout_5_min">5 минут</string>
+    <string name="adaptive_playback_timeout_5_min_summary">Включено (5 минут)</string>
+    <string name="adaptive_playback_timeout_10_min">10 минут</string>
+    <string name="adaptive_playback_timeout_10_min_summary">Включено (10 минут)</string>
+    <string name="adaptive_playback_disabled_summary">Выключено</string>
+    <string name="adaptive_playback_screen_title">Адаптивное воспроизведение</string>
 
     <!-- Custom logo -->
     <string name="status_bar_logo_title">Логотип</string>
@@ -1580,6 +1638,13 @@
     <!-- Doze on charge -->
     <string name="doze_on_charge_title">Всегда показывать при зарядке</string>
     <string name="doze_on_charge_summary">Отображать информацию во время зарядки устройства</string>
+    
+    <!-- Doze brightness -->
+    <string name="doze_brightness_category_title">Яркость</string>
+    <string name="doze_brightness_title">Всегда включённый экран</string>
+    <string name="pulse_brightness_title">Пульсация при пробуждении</string>
+    <string name="doze_brightness_force_title">Принудительные значения яркости</string>
+    <string name="doze_brightness_force_summary">Использовать пользовательские значения яркости, даже если они выше яркости экрана</string>
 
     <!-- Volume link notification -->
     <string name="volume_link_notification_title">Связать громкость вызова и уведомлений</string>
@@ -1667,6 +1732,24 @@
     <string name="sidebar_summary">Быстрый запуск приложений в плавающем окне</string>
 
     <!-- Smartspace -->
+    <string name="lockscreen_smartspace_extras_title">Дополнительные элементы Smartspace</string>
+    <string name="lockscreen_smartspace_extras_summary">Показывать дополнительную информацию на экране блокировки и Always-on Display</string>
+    <string name="lockscreen_smartspace_extras_weather_title">Погодные условия</string>
+    <string name="lockscreen_smartspace_extras_weather_summary">Показывать прогнозы погоды и оповещения от Smartspace</string>
+    <string name="lockscreen_smartspace_extras_flashlight_title">Фонарик</string>
+    <string name="lockscreen_smartspace_extras_flashlight_summary">Показывать состояние фонарика и выключать его нажатием</string>
+    <string name="lockscreen_smartspace_extras_default_events_title">Другая информация Smartspace</string>
+    <string name="lockscreen_smartspace_extras_default_events_summary">Показывать предстоящие будильники, уровень заряда батареи и карточки Smartspace (например, таймеры и напоминания)</string>
+    <string name="lockscreen_smartspace_extras_navigation_title">Карты и навигация</string>
+    <string name="lockscreen_smartspace_extras_navigation_summary">Показывать маршруты и информацию о поездках из активных уведомлений навигации</string>
+    <string name="lockscreen_smartspace_extras_calendar_title">События календаря</string>
+    <string name="lockscreen_smartspace_extras_calendar_summary">Показывать текущие события и события на ближайший час, если разрешено отображение личных данных на экране блокировки</string>
+    <string name="lockscreen_smartspace_extras_bluetooth_title">Bluetooth и Fast Pair</string>
+    <string name="lockscreen_smartspace_extras_bluetooth_summary">Показывать подключенные устройства, обложки Fast Pair и уровень заряда батареи</string>
+    <string name="lockscreen_smartspace_extras_music_title">Музыка</string>
+    <string name="lockscreen_smartspace_extras_music_summary">Показывать играющую песню и исполнителя с учетом настроек конфиденциальности экрана блокировки</string>
+    <string name="lockscreen_smartspace_extras_messages_title">Случайные сообщения</string>
+    <string name="lockscreen_smartspace_extras_messages_summary">Показывать приветствие в зависимости от времени суток со случайным сообщением на второй строке</string>
     <string name="lockscreen_smartspace_title">Smartspace</string>
     <string name="lockscreen_smartspace_summary">Показывать Google Smartspace при наличии</string>
 
@@ -1859,22 +1942,25 @@
     <string name="notification_row_transparency_summary">Установить полупрозрачный фон для уведомлений в быстрых настройках</string>
     <string name="notification_row_transparency_lockscreen_title">Полупрозрачные уведомления на экране блокировки</string>
     <string name="notification_row_transparency_lockscreen_summary">Установить полупрозрачный фон для уведомлений на экране блокировки</string>
-    <string name="lock_screen_moto_compact_notifications_title">Компактный дизайн уведомлений Moto</string>
-    <string name="lock_screen_moto_compact_notifications_summary">Отображать до семи значков приложений в отдельных кругах. Нажмите на значок для предпросмотра уведомлений; нажмите еще раз, чтобы свернуть.</string>
-    <string name="lock_screen_moto_compact_notifications_disabled_summary">Включите компактные уведомления на экране блокировки, чтобы использовать этот дизайн</string>
-    <string name="lock_screen_stacked_notifications_title">Стопки уведомлений на экране блокировки</string>
-    <string name="lock_screen_stacked_notifications_summary">Располагать уведомления на экране блокировки в виде скругленных карточек. Нажмите на стопку для разворачивания; нажмите на пустое место, чтобы свернуть.</string>
-    <string name="lock_screen_stacked_notifications_compact_summary">Отключите компактные уведомления на экране блокировки, чтобы использовать стопки карточек</string>
-    <string name="lock_screen_notifications_bottom_anchored_title">Уведомления у нижнего края экрана блокировки</string>
-    <string name="lock_screen_notifications_bottom_anchored_summary">Выравнивать все стили уведомлений в выбранном положении возле нижней части экрана блокировки</string>
-    <string name="lock_screen_notifications_anchor_position_title">Позиция привязки уведомлений</string>
+    <string name="lock_screen_notifications_settings_summary">Выберите стиль и расположение уведомлений</string>
+    <string name="lock_screen_notification_appearance_title">Внешний вид уведомлений</string>
+    <string name="lock_screen_notification_style_hint">Компактный режим включает вариант оформления в стиле Moto. Полный список включает уведомления в виде карточек, расположенных друг за другом, в стиле iOS. Ниже выберите нужный стиль.</string>
+    <string name="lock_screen_moto_compact_notifications_title">Компактные уведомления в стиле Moto</string>
+    <string name="lock_screen_moto_compact_notifications_summary">Настройте компактный режим, добавив до семи значков приложений в отдельные круги. Нажмите на значок, чтобы просмотреть его уведомления, и нажмите ещё раз, чтобы свернуть их.</string>
+    <string name="lock_screen_stacked_notifications_title">Уведомления в виде стопки в стиле iOS</string>
+    <string name="lock_screen_stacked_notifications_summary">Настройте полный список с помощью закруглённых карточек уведомлений в стиле iOS. Нажмите на стопку, чтобы развернуть её, или на свободное место, чтобы свернуть.</string>
+    <string name="lock_screen_notifications_bottom_anchored_title">Уведомления в нижней части экрана</string>
+    <string name="lock_screen_notifications_bottom_anchored_summary">Размещать уведомления ближе к нижней части экрана блокировки. Работает в компактном режиме и в полном списке.</string>
+    <string name="lock_screen_notifications_anchor_position_title">Расположение уведомлений</string>
     <string name="lock_screen_notifications_anchor_position_summary">Положение нижнего края относительно верха экрана. Большие значения смещают уведомления ниже.</string>
     <string name="notifications_above_clock_title">Уведомления над часами</string>
-    <string name="notifications_above_clock_summary">Показывать уведомления поверх пользовательских часов, чтобы полноэкранные стили не смещали их за пределы экрана</string>
+    <string name="notifications_above_clock_summary">Разрешить уведомлениям перекрывать пользовательские или динамические часы. Выравнивание уведомлений по нижнему краю по-прежнему зависит от выбранного положения.</string>
 
     <!-- Ambient Wallpaper -->
     <string name="doze_always_on_wallpaper_title">Обои в режиме Ambient</string>
     <string name="doze_always_on_wallpaper_summary">Показывать обои экрана блокировки на Ambient Display</string>
+    <string name="doze_always_on_wallpaper_blur_title">Размытие обоев в режиме Always-On Display</string>
+    <string name="doze_always_on_wallpaper_blur_summary">Размывать обои на экране Ambient Display</string>
 
     <!-- Squiggle animation for media notification -->
     <string name="media_category_title">Медиаплеер</string>
@@ -1999,53 +2085,6 @@
     <string name="video_wallpaper_playback_failed">Не удается воспроизвести эти обои. Выберите другой файл в разделе Настройки → Темы → Видео-обои.</string>
     <string name="video_wallpaper_waiting_unlock">Разблокируйте устройство для загрузки обоев.</string>
 
-    <!-- Wallpaper Glymps -->
-    <string name="lock_glymps_title">Обои Glymps</string>
-    <string name="lock_glymps_enable_title">Включить обои Glymps</string>
-    <string name="lock_glymps_enable_summary">Менять обои при каждом включении экрана</string>
-    <string name="lock_glymps_wallpaper_target_title">Применять обои к</string>
-    <string name="lock_glymps_source_category">Источник обоев</string>
-    <string name="lock_glymps_source_title">Источник обоев</string>
-    <string name="lock_glymps_source_summary">Выберите источник загрузки обоев</string>
-    
-    <string name="lock_glymps_custom_urls_title">Управление пользовательскими URL</string>
-    <string name="lock_glymps_custom_urls_summary">Добавление или удаление пользовательских ссылок на обои</string>
-    
-    <string name="lock_glymps_folder_title">Локальная папка</string>
-    <string name="lock_glymps_folder_summary">Просмотр расположения папки и количества обоев (макс. 10 обоев)</string>
-    
-    <string name="lock_glymps_download_category">Настройки загрузки</string>
-    <string name="lock_glymps_wifi_only_title">Только по Wi-Fi</string>
-    <string name="lock_glymps_wifi_only_summary">Скачивать обои только при подключении к Wi-Fi</string>
-    
-    <string name="lock_glymps_cache_size_title">Размер кэша</string>
-    <string name="lock_glymps_cache_size_summary">Количество предварительно скачиваемых обоев</string>
-    
-    <string name="lock_glymps_advanced_category">Дополнительно</string>
-    <string name="lock_glymps_clear_cache_title">Очистить кэш</string>
-    <string name="lock_glymps_clear_cache_summary">Удалить все кэшированные обои</string>
-
-    <string name="lock_glymps_behavior_category">Поведение</string>
-    <string name="lock_glymps_change_on_title">Менять обои при</string>
-    <string name="lock_glymps_change_on_summary">Когда менять обои экрана</string>
-    
-    <string name="lock_glymps_timer_interval_title">Интервал таймера</string>
-    <string name="lock_glymps_timer_interval_summary">Как часто автоматически менять обои</string>
-    
-    <!-- Footer -->
-    <string name="lock_glymps_footer_title">Важная информация</string>
-    <string name="lock_glymps_footer_text">📁 Локальная папка: /sdcard/LunarisGlymps\n\n⚠️ На слабых устройствах возможны небольшие задержки\n\n🎨 Совет: Используйте пользовательский акцент в настройках Monet для стабильных цветов</string>
-
-    <!-- Preview strings -->
-    <string name="lock_glymps_preview_category">Текущие обои</string>
-    <string name="lock_glymps_preview_title">Предпросмотр обоев</string>
-    <string name="lock_glymps_preview_summary">Текущие обои экрана блокировки и главного экрана</string>
-    <string name="lock_glymps_lock_screen">Экран блокировки</string>
-    <string name="lock_glymps_home_screen">Главный экран</string>
-    <string name="lock_glymps_apply_now">Применить новые обои</string>
-    <string name="lock_glymps_applying">Применение...</string>
-    <string name="lock_glymps_lock_preview_desc">Предпросмотр обоев экрана блокировки</string>
-    <string name="lock_glymps_home_preview_desc">Предпросмотр обоев главного экрана</string>
 
     <!-- Font styles -->
     <string name="font_styles_title">Стили шрифтов</string>
@@ -2416,6 +2455,8 @@
     <!-- Compose Volume Panel -->
     <string name="volume_category">Громкость</string>
     <string name="compose_volume_style_title">Панель громкости Compose</string>
+    <string name="compose_volume_compact_pill_title">Компактный индикатор громкости</string>
+<string name="compose_volume_compact_pill_summary">Отображать узкий индикатор уровня громкости при её регулировке. Нажмите на него, чтобы открыть выбранную панель.</string>
 
     <!-- Status bar icon order -->
     <string name="status_bar_icon_order_title">Порядок значков в строке состояния</string>
@@ -2610,17 +2651,23 @@
     <!-- Dynamic Bar -->
     <string name="dynamic_bar">Динамическая панель (Dynamic Bar)</string>
     <string name="dynamic_bar_summary">Умный чип в строке состояния для активных событий, таких как запись, медиа, таймеры и многое другое</string>
-    <string name="dynamic_bar_enable">Включить динамическую панель</string>
+    <string name="dynamic_bar_enable">Включить динамическую панель в строке состояния</string>
     <string name="dynamic_bar_enable_summary">Отображать динамический чип в строке состояния для живых событий</string>
     <string name="dynamic_bar_chip_style_title">Стиль чипа в строке состояния</string>
-    <string name="dynamic_bar_keyguard_enable">Динамическая панель на экране блокировки</string>
-    <string name="dynamic_bar_keyguard_enable_summary">Заменить индикатор блокировки чипом динамической панели на экране блокировки с элементами управления и быстрыми действиями</string>
+    <string name="dynamic_bar_keyguard_enable">Включить динамическую панель на экране блокировки</string>
+    <string name="dynamic_bar_keyguard_enable_summary">Отображать динамический элемент на экране блокировки с элементами управления и быстрыми действиями</string>
+    <string name="dynamic_bar_lockscreen_title">Динамическая панель на экране блокировки</string>
+    <string name="dynamic_bar_lockscreen_footer_body">Динамическая панель отображает текущие события в нижней части экрана блокировки, предоставляя элементы управления и быстрые действия. Её переключатель и настройки отображаемых событий не зависят от динамической панели в строке состояния.</string>
+    <string name="dynamic_bar_event_now_playing">Сейчас играет</string>
+    <string name="dynamic_bar_event_now_playing_summary">Распознанные композиции на экране блокировки</string>
     <string name="dynamic_bar_keyguard_battery_chip">Информация о батарее на экране блокировки</string>
     <string name="dynamic_bar_keyguard_battery_chip_disabled">Никогда не показывать</string>
     <string name="dynamic_bar_keyguard_battery_chip_charging">Только при зарядке</string>
     <string name="dynamic_bar_keyguard_battery_chip_always">Всегда показывать</string>
     <string name="dynamic_bar_keyguard_music_pill">Музыкальная пилюля на экране блокировки</string>
     <string name="dynamic_bar_keyguard_music_pill_summary">Показывать медиаплеер в виде пилюли на экране блокировки</string>
+    <string name="dynamic_bar_keyguard_coloros_style">Отображение в стиле ColorOS</string>
+<string name="dynamic_bar_keyguard_coloros_style_summary">Скрывать уведомления и медиаплеер экрана блокировки за динамической капсулой. Нажмите на неё, чтобы отобразить уведомления в полном размере</string>
     <string name="dynamic_bar_keyguard_compact_chip">Компактный чип экрана блокировки</string>
     <string name="dynamic_bar_keyguard_compact_chip_summary">Всегда использовать стиль компактного чипа на экране блокировки. Когда отключено, компактный режим используется только при нехватке места.</string>
     <string name="dynamic_bar_events">События</string>
@@ -2669,11 +2716,11 @@
     <string name="dynamic_bar_event_biometric">Биометрическая разблокировка</string>
     <string name="dynamic_bar_event_biometric_summary">Показывать чип при разблокировке по отпечатку пальца или лицу</string>
     <string name="dynamic_bar_guide_title">Как использовать Dynamic Bar</string>
-    <string name="dynamic_bar_guide_chip">События появляются в строке состояния, отображая активные процессы, такие как запись, воспроизведение медиа и таймеры</string>
+    <string name="dynamic_bar_guide_chip">События отображаются в активной динамической панели, включая запись, воспроизведение мультимедиа и таймеры</string>
     <string name="dynamic_bar_guide_swipe">Когда активно несколько событий, смахните влево или вправо по чипу для переключения между ними</string>
     <string name="dynamic_bar_guide_expand">Нажмите на чип, чтобы развернуть его в подробную карточку с элементами управления и дополнительной информацией</string>
     <string name="dynamic_bar_guide_dismiss">Смахните развернутую карточку в сторону, чтобы закрыть ее. Событие продолжится в фоновом режиме</string>
-    <string name="dynamic_bar_guide_keyguard">Чип динамической панели также появляется в нижней части экрана блокировки с элементами управления воспроизведением и быстрыми действиями</string>
+    <string name="dynamic_bar_guide_keyguard">Включите динамическую панель в настройках экрана блокировки, чтобы отображать в его нижней части динамический элемент с элементами управления и быстрыми действиями. Её переключатель и настройки отображаемых событий не зависят от динамической панели в строке состояния.</string>
     <string name="dynamic_bar_guide_chip_title">Внешний вид чипа</string>
     <string name="dynamic_bar_guide_swipe_title">Смахивание между чипами</string>
     <string name="dynamic_bar_guide_expand_title">Нажмите для развертывания</string>
@@ -2778,7 +2825,9 @@
 
     <!-- AOD Peek -->
     <string name="doze_peek_title">Просмотр AOD (AOD Peek)</string>
-    <string name="doze_peek_summary">Кратковременно показывать Ambient Display при выключении экрана</string>
+    <string name="doze_fp_only_title">Только сканер отпечатков</string>
+    <string name="doze_fp_only_summary">Отображать на экране в режиме сна только значок отпечатка пальца, включая функцию AOD Peek</string>
+    <string name="doze_peek_summary">Кратковременно показывать экран в режиме сна при выключении дисплея. Используется, когда постоянное отображение экрана (Always-on Display) выключено.</string>
     <string name="doze_peek_duration_title">Длительность просмотра</string>
     
     <!-- Notification icons center aligned -->
@@ -2837,7 +2886,7 @@
 
     <!-- Split notification -->
     <string name="qs_split_notification_title">Раздельная панель уведомлений</string>
-    <string name="qs_split_notification_summary">Разделять панель уведомлений на две колонки в ландшафтном режиме</string>
+    <string name="qs_split_notification_summary">Разрешить разделение панели уведомлений на две области в альбомной ориентации экрана. Работает только при включённой функции разделения быстрых настроек.</string>
 
     <!-- Screenshots -->
     <string name="screenshot_clipboard_only_title">Только копировать в буфер обмена</string>
@@ -3056,7 +3105,8 @@
     <string name="pp_spoof_as">Подменять как</string>
     <string name="pp_empty_description">Выбранные приложения будут сообщать выбранную идентичность устройства Pixel для разблокировки эксклюзивных функций Pixel</string>
     <string name="pp_mainline_unsupported">Это устройство уже является Pixel. Подмена недоступна на оригинальных устройствах Pixel.</string>
-
+    <string name="qs_blur_enabled_title">Размытие в быстрых настройках</string>
+    <string name="qs_blur_enabled_summary">Размывать фон панели уведомлений и обоих вариантов дизайна быстрых настроек. Отключите для использования сплошных цветов.</string>
     <string name="qs_mist_enabled_title">Модульные быстрые настройки</string>
     <string name="qs_mist_enabled_summary">Использовать новый модульный дизайн для шапки, плиток, ползунков, медиаплеера и редактора. Требуется перезапуск SystemUI.</string>
     <string name="media_seekbar_style_title">Стиль шкалы воспроизведения медиа</string>
@@ -3065,5 +3115,105 @@
     <string name="media_seekbar_style_glowing">Светящийся</string>
     <string name="media_seekbar_style_gradient_wave">Градиентная волна</string>
     <string name="media_seekbar_style_cos">COS</string>
+    <string name="media_seekbar_style_comet_trail">След кометы</string>
 
+   <string name="network_speed_settings_title">Индикатор сети</string>
+    <string name="network_speed_settings_summary">Скорость сети, автоскрытие, расположение и формат текста</string>
+    <string name="network_speed_enabled_title">Включить индикатор сети</string>
+    <string name="network_speed_enabled_summary">Отображать скорость сети в реальном времени в строке состояния</string>
+    <string name="network_speed_auto_hide_title">Автоскрытие</string>
+    <string name="network_speed_auto_hide_summary">Скрывать индикатор, когда скорость скачивания и отдачи равна нулю</string>
+    <string name="network_speed_position_title">Расположение индикатора</string>
+    <string name="network_speed_position_left">Слева (между часами и уведомлениями)</string>
+    <string name="network_speed_position_right">Справа (в конце)</string>
+    <string name="network_speed_layout_title">Формат текста</string>
+    <string name="network_speed_layout_single">В одну строку (единицы измерения рядом с числом)</string>
+    <string name="network_speed_layout_dual">В две строки (единицы измерения под числом)</string>
+
+    <string name="edge_light_design_chase_around">Преследование по кругу</string>
+    <string name="edge_light_design_mirror_rain">Зеркальный дождь</string>
+    <string name="edge_light_design_corner_out">Из угла наружу</string>
+    <string name="edge_light_design_fire_dance">Танец огня</string>
+    <string name="edge_light_design_side_ripples">Боковые волны</string>
+    <string name="edge_light_design_flat_ripples">Плоские волны</string>
+    <string name="edge_light_design_flat_bars">Плоские полосы</string>
+    <string name="edge_light_design_side_bars">Боковые полосы</string>
+    <string name="edge_light_design_flat_streaks">Плоские шлейфы</string>
+    <string name="edge_light_design_side_streaks">Боковые шлейфы</string>
+    <string name="edge_light_design_side_flutter">Боковое мерцание</string>
+    <string name="edge_light_design_flat_flutter">Плоское мерцание</string>
+    <string name="edge_light_design_flat_waves">Плоские волны</string>
+    <string name="edge_light_design_side_waves">Боковые волны</string>
+    <string name="edge_light_design_waves_around">Волны по кругу</string>
+    <string name="edge_light_design_lights_around">Огни по кругу</string>
+    <string name="edge_light_design_bars_around">Полосы по кругу</string>
+    <string name="edge_light_design_side_braids">Боковые косички</string>
+    <string name="edge_light_design_side_lights">Боковые огни</string>
+    <string name="edge_light_design_serial_lights">Последовательные огни</string>
+    <string name="edge_light_design_serials_around">Последовательные огни по кругу</string>
+    <string name="edge_light_design_snow_particles">Снежные частицы</string>
+    <string name="edge_light_design_bubble_particles">Пузырьки</string>
+    <string name="edge_light_design_dot_particles">Точечные частицы</string>
+    <string name="edge_light_design_strings_around">Гирлянды по кругу</string>
+    <string name="edge_light_animation_speed_title">Скорость анимации</string>
+    <string name="edge_light_animation_speed_summary">Скорость движения светового эффекта</string>
+    <string name="edge_light_design_length_title">Длина эффекта</string>
+    <string name="edge_light_design_length_summary">Длина шлейфов и радиус разлета частиц</string>
+    <string name="edge_light_design_size_title">Размер эффекта</string>
+    <string name="edge_light_design_size_summary">Высота полос и волн либо размер частиц</string>
+    <string name="edge_light_design_density_title">Плотность эффекта</string>
+    <string name="edge_light_design_density_summary">Количество огней, полос, волн или частиц</string>
+    <string name="edge_light_animation_direction_title">Направление анимации</string>
+    <string name="edge_light_direction_normal">Нормальное</string>
+    <string name="edge_light_direction_reversed">Обратное</string>
+    <string name="lockscreen_media_player_style_title">Стиль медиаплеера</string>
+    <string name="lockscreen_media_player_style_default">По умолчанию</string>
+    <string name="lockscreen_media_player_style_album_art">Обложка альбома</string>
+    <string name="lockscreen_media_player_style_one_ui">One UI</string>
+    <string name="lockscreen_media_player_style_cos">COS</string>
+
+  <!-- System blur -->
+<string name="system_blur_settings_title">Системное размытие</string>
+<string name="system_blur_settings_summary">Настройка оттенка, радиуса размытия и стеклянной окантовки в системе и лаунчере</string>
+<string name="system_blur_tint_category">Оттенок</string>
+<string name="system_blur_tint_override_title">Переопределить оттенок</string>
+<string name="system_blur_tint_override_summary">Использовать одинаковый оттенок для всех системных поверхностей с размытием</string>
+<string name="system_blur_tint_mode_title">Цвет оттенка</string>
+<string name="system_blur_custom_color_title">Пользовательский цвет</string>
+<string name="system_blur_tint_alpha_title">Непрозрачность оттенка</string>
+<string name="system_blur_tint_alpha_summary" formatted="false">0% — прозрачный; 100% — полностью непрозрачный</string>
+<string name="system_blur_radius_category">Радиус размытия</string>
+<string name="system_blur_radius_override_title">Переопределить радиус размытия</string>
+<string name="system_blur_radius_override_summary">Использовать одинаковый радиус размытия для всех системных поверхностей</string>
+<string name="system_blur_radius_title">Радиус</string>
+<string name="hybrid_rendering_title">Гибридный рендеринг (экспериментальная функция)</string>
+<string name="hybrid_rendering_summary">Выберите приложения, которые будут использовать Vulkan для отрисовки интерфейса</string>
+<string name="hybrid_rendering_enable">Использовать гибридный рендеринг</string>
+<string name="hybrid_rendering_warning_title">Экспериментальная функция</string>
+<string name="hybrid_rendering_warning_summary">На некоторых устройствах Vulkan может вызывать графические артефакты, проблемы с воспроизведением видео или сбои приложений. Если в приложении возникают проблемы, отключите Vulkan для этого приложения и запустите его заново. Чтобы восстановить стандартный режим рендеринга для всех приложений, отключите гибридный рендеринг.</string>
+<string name="hybrid_rendering_systemui">Использовать Vulkan для SystemUI</string>
+<string name="hybrid_rendering_systemui_summary">Строка состояния, панель навигации, быстрые настройки и панель громкости</string>
+<string name="hybrid_rendering_launcher">Использовать Vulkan для стандартного лаунчера</string>
+<string name="hybrid_rendering_apps">Приложения, использующие Vulkan</string>
+<plurals name="hybrid_rendering_selection">
+    <item quantity="one">Выбрано %1$d приложение · %2$s</item>
+    <item quantity="few">Выбрано %1$d приложения · %2$s</item>
+    <item quantity="many">Выбрано %1$d приложений · %2$s</item>
+    <item quantity="other">Выбрано %1$d приложения · %2$s</item>
+</plurals>
+<string name="hybrid_rendering_apps_summary">Остальные приложения используют OpenGL</string>
+<string name="hybrid_rendering_vulkan_composition">Использовать Vulkan для композиции системы</string>
+    <string name="hybrid_rendering_vulkan_composition_summary">Может улучшить плавность кадров при размытии фона на поддерживаемых устройствах. Перезагрузите устройство для применения изменений.</string>
+<string name="hybrid_rendering_footer">При изменении выбора затронутое работающее приложение будет закрыто. SystemUI перезапустится автоматически. Остальные приложения применят новые настройки при следующем запуске. Если Vulkan недоступен, приложения будут использовать OpenGL. Чтобы повторно попробовать запустить Vulkan после сбоя при запуске приложения, выключите и снова включите гибридный рендеринг.</string>
+<string name="hybrid_rendering_save_failed">Не удалось сохранить выбор приложений</string>
+<!-- Play Store detach -->
+    <string name="play_store_detach_title">Отвязка от Play Store</string>
+    <string name="play_store_detach_summary">Скрывать выбранные приложения в Google Play Маркете, чтобы предотвратить обновления</string>
+    <string name="play_store_detach_enable">Отвязать приложения от Play Store</string>
+    <string name="play_store_detach_apps">Отвязанные приложения</string>
+    <string name="play_store_detach_apps_count">Отвязанные приложения (%1$d)</string>
+    <string name="play_store_detach_loading">Загрузка приложений…</string>
+    <string name="play_store_detach_no_apps">Приложения не найдены</string>
+    <string name="play_store_detach_footer">Выбранные приложения скрываются в Google Play Маркете, поэтому не отображаются в списке обновлений и не обновляются автоматически. Если Play Маркет уже запущен, перезапустите его, чтобы изменения вступили в силу.</string>
+    <string name="play_store_detach_save_failed">Не удалось сохранить выбор приложений</string>
 </resources>

@@ -7,6 +7,8 @@
 
     <string name="lunaris_qs_brightness_slider">Яркость</string>
     <string name="lunaris_qs_volume_slider">Громкость</string>
+    <string name="lunaris_qs_brightness_tile">Управление яркостью (2×2)</string>
+    <string name="lunaris_qs_volume_tile">Управление громкостью (2×2)</string>
     <string name="lunaris_qs_flashlight_slider">Ползунок фонарика</string>
     <string name="lunaris_qs_flashlight_slider_hint">Нажмите для переключения. Удерживайте и перетаскивайте для регулировки яркости.</string>
     <string name="lunaris_qs_slider_rotate_horizontal">Сделать ползунок горизонтальным</string>
@@ -53,9 +55,17 @@
 
     <!-- Disable stacked mobile icons -->
     <string name="disable_stacked_mobile_icons_title">Отключить объединенный значок данных</string>
+    
+    <string name="status_bar_small_network_type_title">Small network type icon</string>
 
     <!-- 4G icon instead LTE -->
     <string name="fourg_icon_title">Значок 4G</string>
+
+    <!-- 5G SA icon -->
+    <string name="status_bar_fiveg_sa_icon_title">Индикатор 5G</string>
+    <string name="status_bar_fiveg_sa_icon_default">По умолчанию (5G SA)</string>
+    <string name="status_bar_fiveg_sa_icon_plus">5G+</string>
+    <string name="status_bar_fiveg_sa_icon_only">5G</string>
 
     <!-- Weather -->
     <string name="weather_condition_clouds">Облачно</string>
@@ -95,6 +105,27 @@
 
     <!-- Button to restart SystemUI, within the Restart Options dialog -->
     <string name="global_action_restart_systemui">SystemUI</string>
+    <string name="power_menu_options">Параметры питания</string>
+    <string name="power_menu_choice_systemui">Перезапустить SystemUI</string>
+    <string name="power_menu_choice_systemui_description">Быстро — перезапускает только интерфейс</string>
+    <string name="power_menu_choice_system">Перезагрузить устройство</string>
+    <string name="power_menu_choice_system_description">Полная перезагрузка</string>
+    <string name="power_menu_choice_recovery">Перезагрузка в Recovery</string>
+    <string name="power_menu_choice_recovery_description">Загружает напрямую в режим восстановления (Recovery)</string>
+    <string name="power_menu_choice_bootloader">Перезагрузка в Bootloader</string>
+    <string name="power_menu_choice_bootloader_description">Загружает в режим загрузчика (Bootloader)</string>
+    <string name="power_menu_choice_fastboot">Перезагрузка в Fastbootd</string>
+    <string name="power_menu_choice_fastboot_description">Загружает в режим fastbootd</string>
+    <string name="power_menu_choice_download">Перезагрузка в режим загрузки</string>
+    <string name="power_menu_choice_download_description">Загружает в режим загрузки (Download)</string>
+    <string name="power_menu_restart_options">Параметры перезагрузки</string>
+    <string name="power_menu_more_actions">Другие действия</string>
+    <string name="power_menu_slide_to_power_off">Сдвиньте для выключения</string>
+    <string name="power_menu_slide_to_recovery">Сдвиньте для входа в Recovery</string>
+    <string name="power_menu_slide_to_bootloader">Сдвиньте для входа в Bootloader</string>
+    <string name="power_menu_slide_to_restart">Сдвиньте для перезагрузки</string>
+    <string name="power_menu_slide_up">Сдвиг вверх: %1$s</string>
+    <string name="power_menu_slide_down">Сдвиг вниз: %1$s</string>
 
     <!-- On The Go -->
     <string name="onthego_notif_ticker">Режим On-The-Go активирован</string>
@@ -325,6 +356,8 @@
     <string name="ax_dynamic_bar_sports_final">Матч окончен</string>
     <string name="ax_dynamic_bar_sports_halftime">Перерыв</string>
     <string name="ax_dynamic_bar_sports_upcoming">Предстоящий</string>
+    <string name="ax_dynamic_bar_notification">Уведомление</string>
+    <string name="ax_dynamic_bar_sensitive_content">Конфиденциальное содержимое</string>
 
     <!-- Screenshot -->
     <string name="quick_settings_screenshot_label">Снимок экрана</string>
@@ -403,4 +436,8 @@
     <string name="lunaris_qs_folder_empty">Добавьте плитки через редактор быстрых настроек</string>
     <string name="lunaris_qs_folder_shape_panel">Использовать форму панели</string>
     <string name="lunaris_qs_folder_resize_hint">Выберите плитку, затем перетащите ее угол для изменения размера. Нажмите на угол, чтобы изменить ширину.</string>
+    <string name="lockscreen_app_shortcut_start">Приложение экрана блокировки 1</string>
+    <string name="lockscreen_app_shortcut_end">Приложение экрана блокировки 2</string>
+    <string name="lockscreen_app_open">Открыть <xliff:g id="app_name" example="Calculator">%1$s</xliff:g></string>
+    <string name="lockscreen_app_unlock_to_open">Разблокируйте, чтобы открыть <xliff:g id="app_name" example="Calculator">%1$s</xliff:g></string>
 </resources>

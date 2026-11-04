@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Lunaris AOSP
+     SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="app_name">Разметка</string>
+
+    <string name="action_back">Назад</string>
+    <string name="action_delete">Удалить исходное изображение</string>
+    <string name="action_undo">Отменить</string>
+    <string name="action_redo">Повторить</string>
+    <string name="action_share">Поделиться</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_rotate">Повернуть</string>
+    <string name="action_add_text">Добавить текст</string>
+    <string name="action_edit_text">Изменить текст</string>
+    <string name="action_remove_text">Удалить текст</string>
+    <string name="action_custom_color">Свой цвет</string>
+
+    <string name="tool_color">Цвет</string>
+    <string name="tool_crop">Обрезка</string>
+    <string name="tool_pen">Ручка</string>
+    <string name="tool_highlighter">Маркер</string>
+    <string name="tool_blur">Размытие</string>
+    <string name="tool_eraser">Ластик</string>
+    <string name="tool_text">Текст</string>
+
+    <string name="tool_size">Размер: %1$s</string>
+    <string name="blur_mosaic">Мозаика</string>
+    <string name="blur_smooth">Плавное размытие</string>
+
+    <string name="ratio_free">Произвольно</string>
+    <string name="ratio_square">Квадрат</string>
+
+    <string name="font_modern">Современный</string>
+    <string name="font_classic">Классический</string>
+    <string name="font_mono">Моноширинный</string>
+    <string name="font_script">Рукописный</string>
+
+    <string name="color_red">Красный</string>
+    <string name="color_orange">Оранжевый</string>
+    <string name="color_yellow">Жёлтый</string>
+    <string name="color_green">Зелёный</string>
+    <string name="color_blue">Синий</string>
+    <string name="color_purple">Фиолетовый</string>
+    <string name="color_pink">Розовый</string>
+    <string name="color_white">Белый</string>
+    <string name="color_black">Чёрный</string>
+    <string name="color_hue">Оттенок</string>
+    <string name="color_saturation">Насыщенность</string>
+    <string name="color_brightness">Яркость</string>
+
+    <string name="canvas_description">Редактируемое изображение</string>
+    <string name="loading">Загрузка изображения</string>
+    <string name="working">Подготовка изображения</string>
+    <string name="text_hint">Введите текст</string>
+
+    <string name="delete_title">Удалить исходное изображение?</string>
+    <string name="delete_message">Исходное изображение и несохранённые правки будут потеряны.</string>
+    <string name="discard_title">Отменить изменения?</string>
+    <string name="discard_message">Изменения не были сохранены.</string>
+    <string name="discard">Отменить</string>
+    <string name="keep_editing">Продолжить редактирование</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="done">Готово</string>
+    <string name="close">Закрыть</string>
+
+    <string name="saved">Сохранено в галерею</string>
+    <string name="deleted">Изображение удалено</string>
+    <string name="error_load">Не удалось открыть это изображение</string>
+    <string name="error_save">Не удалось сохранить изображение</string>
+    <string name="error_share">Не удалось поделиться изображением</string>
+    <string name="error_delete">Не удалось удалить изображение</string>
+</resources>

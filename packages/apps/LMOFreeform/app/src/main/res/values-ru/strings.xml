@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Боковая панель</string>
+
+    <!--SettingsFragment-->
+    <string name="enable_sideline">Использовать боковую панель</string>
+    <string name="sidebar_label">Боковая панель</string>
+    <string name="sidebar_summary">Быстрый запуск приложений в плавающем окне</string>
+    <string name="sidebar_app_setting_label">Закреплённые приложения</string>
+    <string name="sidebar_settings_description">Открыть настройки боковой панели</string>
+    <string name="sidebar_predicted_apps">Показывать рекомендации приложений</string>
+    <string name="sidebar_predicted_apps_summary">Показывать до 6 рекомендуемых приложений под закреплёнными</string>
+    <string name="sidebar_app_suggested_summary">Сейчас отображается как рекомендуемое. Включите, чтобы закрепить сверху.</string>
+    <string name="sidebar_auto_enable_selected_apps">Автоматически включать для выбранных приложений</string>
+    <string name="sidebar_auto_enable_selected_apps_summary">Автоматически показывать боковую панель при запуске выбранных приложений</string>
+    <string name="sidebar_per_app_config">Настроить приложения</string>
+    <string name="sidebar_per_app_config_summary">Выберите приложения, при запуске которых боковая панель будет включаться автоматически</string>
+    <string name="sidebar_launch_mode">Открывать приложения в</string>
+    <string name="sidebar_freeform_control_mode">Режим управления свободными окнами</string>
+    <string name="sidebar_freeform_control_gesture">Жесты</string>
+    <string name="sidebar_freeform_control_button">Кнопки</string>
+
+    <!-- Sidebar customization -->
+    <string name="sidebar_customization_title">Настройка боковой панели</string>
+
+    <!-- Sections -->
+    <string name="sidebar_section_slider">Настройки ползунка</string>
+    <string name="sidebar_section_layout">Настройки макета</string>
+    <string name="sidebar_section_visual">Визуальные эффекты</string>
+    <string name="sidebar_section_miscellaneous">Прочее</string>
+
+    <!-- Slider settings -->
+    <string name="sidebar_transparency_value">Прозрачность ползунка: %1$.2f</string>
+    <string name="sidebar_length_value">Длина ползунка: %1$d</string>
+    <string name="sidebar_width_value">Ширина ползунка: %1$d</string>
+    <string name="sidebar_position_label">Положение ползунка</string>
+    <string name="sidebar_left">Слева</string>
+    <string name="sidebar_right">Справа</string>
+    <string name="sidebar_lock_position_title">Зафиксировать положение ползунка</string>
+    <string name="sidebar_lock_position_summary">Запретить перемещение ползунка долгим нажатием и перетаскиванием</string>
+
+    <!-- Layout settings -->
+    <plurals name="sidebar_columns_value">
+        <item quantity="one">%1$d столбец</item>
+        <item quantity="few">%1$d столбца</item>
+        <item quantity="many">%1$d столбцов</item>
+        <item quantity="other">%1$d столбца</item>
+    </plurals>
+    <string name="sidebar_icon_size_value">Размер значков: %1$d dp</string>
+    <string name="sidebar_icon_padding_value">Отступ значков: %1$d dp</string>
+    <string name="sidebar_icon_padding_summary">Пространство вокруг каждого значка</string>
+    <string name="sidebar_column_spacing_value">Интервал между столбцами: %1$d dp</string>
+    <string name="sidebar_column_spacing_summary">Расстояние между столбцами</string>
+    <string name="sidebar_corner_radius_value">Радиус скругления: %1$d dp</string>
+    <string name="sidebar_bg_transparency_value">Прозрачность фона: %1$.2f</string>
+    <string name="sidebar_reset_defaults">Сбросить по умолчанию</string>
+
+    <!-- Visual effects -->
+    <string name="sidebar_drop_shadow_title">Отбрасываемая тень</string>
+    <string name="sidebar_drop_shadow_summary">Добавить эффект тени для боковой панели</string>
+    
+    <!-- Miscellaneous -->
+    <string name="sidebar_tap_to_open_title">Открывать панель нажатием</string>
+    <string name="sidebar_tap_to_open_summary">Открывать боковую панель при нажатии на ползунок</string>
+    <string name="sidebar_swipe_to_open_title">Открывать панель свайпом</string>
+    <string name="sidebar_swipe_to_open_summary">Открывать боковую панель при горизонтальном смахивании ползунка</string>
+    <string name="sidebar_hide_on_gamespace_title">Скрывать при активном GameSpace</string>
+    <string name="sidebar_hide_on_gamespace_summary">Автоматически скрывать ползунок боковой панели при запуске игры в GameSpace</string>
+
+    <string name="sidebar_launch_freeform">Свободном окне</string>
+    <string name="sidebar_launch_fullscreen">Полноэкранном режиме</string>
+    <string name="sidebar_launch_bubble">Всплывающем окне</string>
+
+    <!-- Sidebar autohide -->
+    <string name="sidebar_auto_hide_title">Автоскрытие ползунка</string>
+    <string name="sidebar_auto_hide_summary">Делать ползунок почти невидимым при бездействии</string>
+    <string name="sidebar_auto_hide_timeout_value">Скрывать через: %d с</string>
+    <string name="sidebar_auto_hide_timeout_summary">Ползунок становится прозрачным по истечении указанного времени бездействия</string>
+</resources>

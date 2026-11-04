@@ -3,6 +3,7 @@
     <string name="at_a_glance_title">At a Glance</string>
     <string name="show_at_a_glance_title">Показывать At a Glance</string>
     <string name="show_at_a_glance_summary">Отображать Quickspace или Smartspace на главном экране</string>
+    <string name="at_a_glance_black_title">Чёрный текст и значки</string>
     <string name="use_smartspace_title">Использовать Smartspace</string>
     <string name="use_smartspace_on">Smartspace (по умолчанию)</string>
     <string name="use_smartspace_off">Quickspace</string>

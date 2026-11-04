@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2024-2026 Lunaris AOSP
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!-- Local Voicemail Settings -->
+    <string name="local_voicemail_title">Локальная голосовая почта</string>
+    <string name="local_voicemail_summary">Автоответчик на самом устройстве без услуг оператора</string>
+    <string name="local_voicemail_enable_title">Включить автоответчик на устройстве</string>
+    <string name="local_voicemail_enable_summary">Автоматически отвечает на входящие после задержки и записывает сообщения звонящих прямо в память</string>
+
+    <string name="local_voicemail_ring_delay_title">Задержка перед ответом</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Выберите задержку меньше, чем таймаут сброса у вашего оператора.</string>
+    <string name="local_voicemail_save_pending">Не удалось добавить сообщение во входящие. Запись сохранена для повторной попытки.</string>
+
+    <string name="local_voicemail_max_duration_title">Макс. длительность записи</string>
+    <string name="local_voicemail_max_duration_summary">%s</string>
+
+    <string name="local_voicemail_filter_title">Отвечать на вызовы от</string>
+    <string name="local_voicemail_filter_summary">%s</string>
+
+    <string name="local_voicemail_greeting_title">Приветствие автоответчика</string>
+    <string name="local_voicemail_greeting_summary">Проигрывать приветствие звонящим</string>
+    <string name="local_voicemail_greeting_play">Прослушать стандартное приветствие</string>
+    <string name="local_voicemail_greeting_record">Записать своё приветствие</string>
+    <string name="local_voicemail_greeting_reset">Сбросить на стандартное</string>
+    <string name="local_voicemail_greeting_recorded_toast">Своё приветствие сохранено</string>
+
+    <!-- InCallUI & Notification actions -->
+    <string name="local_voicemail_send_to_voicemail">На автоответчик</string>
+    <string name="local_voicemail_recording_notification_title">Запись локальной голосовой почты</string>
+    <string name="local_voicemail_recording_notification_text">Звонящий оставляет сообщение</string>
+    <string name="local_voicemail_notification_channel_name">Локальная голосовая почта</string>
+    <string name="local_voicemail_pick_up">Ответить</string>
+    <string name="local_voicemail_ending_call">Завершение вызова автоответчика</string>
+    <string name="local_voicemail_playing_greeting">Воспроизведение приветствия</string>
+    <string name="local_voicemail_failed">Локальной голосовой почте не удалось получить доступ к аудио вызова</string>
+    <string name="local_voicemail_unsupported">Для работы локальной голосовой почты нужна поддержка захвата аудио сотовой связи и доступ к микрофону. Разблокируйте телефон для настройки.</string>
+    <string name="local_voicemail_greeting_recording">Запись приветствия…</string>
+    <string name="local_voicemail_greeting_recording_body">Произнесите приветствие и сохраните его. Запись остановится через 30 секунд. Для звонящих добавится звуковой сигнал.</string>
+    <string name="local_voicemail_greeting_record_failed">Не удалось записать приветствие</string>
+    <string name="local_voicemail_greeting_save">Сохранить приветствие</string>
+    <string name="local_voicemail_greeting_reset_done">Стандартное приветствие восстановлено</string>
+</resources>
