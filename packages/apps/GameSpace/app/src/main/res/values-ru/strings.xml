@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-FileCopyrightText: Chaldeaprjkt
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- Игровое пространство -->
+    <string name="settings_title">Игровое пространство</string>
+    <string name="app_selector_label">Выберите игру</string>
+    <string name="in_game_preferences_title">Настройки в игре</string>
+    <string name="game_list_title">Библиотека</string>
+    <string name="app_search_title">Поиск</string>
+    <string name="add_game">Добавить игру</string>
+    <string name="launch_game">Запустить игру</string>
+
+    <!-- Быстрый запуск приложений -->
+    <string name="quick_start_apps_title">Быстрый запуск приложений</string>
+    <string name="quick_start_apps_summary">Выберите приложения для быстрого запуска</string>
+
+    <!-- Автоматическая яркость -->
+    <string name="auto_brightness_disabled_title">Отключить автояркость</string>
+    <string name="auto_brightness_disabled_summary">Сохранять постоянный уровень яркости во время игры</string>
+
+    <!-- Жест тремя пальцами -->
+    <string name="three_screenshot_disabled_summary">Временно отключать жест снимка экрана тремя пальцами во время игры</string>
+    <string name="three_screenshot_disabled_title">Отключить жест тремя пальцами</string>
+
+    <!-- Двойное касание для выключения экрана -->
+    <string name="double_tap_to_sleep_title">Отключить двойное касание для выключения экрана</string>
+    <string name="double_tap_to_sleep_summary">Отключать двойное касание по строке состояния для выключения экрана во время игры</string>
+
+    <!-- Не выключать экран -->
+    <string name="stay_awake_title">Не выключать экран</string>
+    <string name="stay_awake_summary">Не выключать экран во время игры</string>
+
+    <!-- Блокировка жестов -->
+    <string name="lock_gesture_title">Блокировка жестов</string>
+    <string name="lock_gesture_summary">Отключать экранные жесты во время игры</string>
+
+    <!-- Блокировка полноэкранных уведомлений -->
+    <string name="suppress_fullscreen_intent_title">Блокировать полноэкранные события</string>
+    <string name="suppress_fullscreen_intent_summary">Не показывать полноэкранные события, например входящие вызовы, во время игры</string>
+
+    <!-- Настройки отдельных приложений -->
+    <string name="per_app_title">Настроить игру</string>
+    <string name="per_app_mode_title">Предпочтительный режим</string>
+    <string name="per_app_angle_title">Графический драйвер</string>
+    <string name="per_app_unregister">Удалить %1$s из библиотеки</string>
+
+    <!-- Отключение отладки ADB -->
+    <string name="adb_disabled_title">Отключить отладку по USB</string>
+    <string name="adb_disabled_summary">Временно отключать отладку USB через ADB во время игры</string>
+
+    <!-- Входящие вызовы -->
+    <string name="in_game_calls_title">Вызовы во время игры</string>
+    <string name="in_game_calls_no_action">Без действий</string>
+    <string name="in_game_calls_auto_answer">Автоматически отвечать</string>
+    <string name="in_game_calls_auto_reject">Автоматически отклонять</string>
+    <string name="in_game_calls_received_number">Входящий вызов от %1$s</string>
+    <string name="in_game_calls_rejected_number">Вызов от %1$s отклонён</string>
+
+    <!-- Режим уведомлений Danmaku -->
+    <string name="danmaku_notification_mode_title">Режим уведомлений Danmaku</string>
+    <string name="danmaku_notification_mode_summary">Показывать уведомления в виде бегущих комментариев (Danmaku) во время игры</string>
+
+    <!-- Прозрачность меню игрового пространства -->
+    <string name="gamespace_menu_opacity_title">Прозрачность наложенного меню</string>
+
+    <!-- Обход зарядки -->
+    <string name="bypass_charge_enabled_title">Обход зарядки</string>
+    <string name="bypass_charge_enabled_summary">Включать обход зарядки во время игры</string>
+
+    <!-- Окно вызова -->
+    <string name="incoming_call">Входящий вызов…</string>
+    <string name="call_overlay_enabled_title">Окно вызова</string>
+    <string name="call_overlay_enabled_summary">Показывать компактное окно для ответа на вызовы или их отклонения</string>
+
+    <!-- Режимы звонка -->
+    <string name="ringer_mode_title">Режим звука во время игры</string>
+    <string name="ringer_mode_silent">Без звука</string>
+    <string name="ringer_mode_vibrate">Вибрация</string>
+    <string name="ringer_mode_normal">Обычный</string>
+    <string name="ringer_mode_no_change">Не изменять</string>
+
+    <!-- Режимы игры -->
+    <string name="game_mode_unsupported">Не поддерживается</string>
+    <string name="game_mode_balanced">Сбалансированный</string>
+    <string name="game_mode_performance">Производительность</string>
+    <string name="game_mode_battery">Энергосбережение</string>
+
+    <!-- Игровая панель -->
+    <string name="save">Сохранить</string>
+    <string name="panel_options">Настройки панели</string>
+    <string name="brightness_slider">Ползунок яркости</string>
+    <string name="fps_graph">График FPS</string>
+    <string name="selected_tiles">Выбранные плитки</string>
+    <string name="available_tiles">Доступные плитки</string>
+    <string name="drag_tiles_here">Перетащите плитки сюда</string>
+    <string name="all_tiles_added">Все плитки добавлены</string>
+    <string name="fps_stats">мин. %1$d | ср. %2$d | макс. %3$d</string>
+
+    <!-- Названия плиток -->
+    <string name="tile_danmaku">Danmaku</string>
+    <string name="tile_stay_awake">Не выключать экран</string>
+    <string name="tile_wifi">Wi-Fi</string>
+    <string name="tile_dnd">Не беспокоить</string>
+    <string name="tile_fps_info">Информация о FPS</string>
+    <string name="tile_auto_rotate">Автоповорот</string>
+    <string name="tile_boost_memory">Ускорение памяти</string>
+    <string name="tile_settings">Настройки</string>
+    <string name="tile_airplane_mode">Режим полёта</string>
+    <string name="tile_bluetooth">Bluetooth</string>
+    <string name="tile_mobile_data">Мобильные данные</string>
+    <string name="tile_touch_boost">Ускорение отклика</string>
+    <string name="tile_flashlight">Фонарик</string>
+    <string name="tile_dark_mode">Тёмная тема</string>
+    <string name="tile_location">Местоположение</string>
+    <string name="tile_battery_saver">Энергосбережение</string>
+    <string name="tile_hotspot">Точка доступа</string>
+    <string name="tile_nfc">NFC</string>
+    <string name="tile_night_light">Ночной режим</string>
+    <string name="tile_aod">Всегда включённый экран</string>
+    <string name="tile_data_saver">Экономия трафика</string>
+    <string name="tile_color_inversion">Инверсия цветов</string>
+    <string name="tile_color_correction">Коррекция цветов</string>
+    <string name="tile_reduce_brightness">Снижение яркости</string>
+    <string name="tile_one_handed">Управление одной рукой</string>
+    <string name="tile_heads_up">Всплывающие уведомления</string>
+    <string name="tile_auto_sync">Автосинхронизация</string>
+    <string name="tile_camera_privacy">Камера</string>
+    <string name="tile_mic_privacy">Микрофон</string>
+    <string name="tile_work_profile">Рабочий профиль</string>
+    <string name="tile_usb_tether">USB-модем</string>
+    <string name="tile_dream">Заставка</string>
+    <string name="tile_reading_mode">Режим чтения</string>
+    <string name="tile_power_share">Обратная зарядка</string>
+    <string name="tile_caffeine">Не выключать экран</string>
+    <string name="tile_vpn">VPN</string>
+    <string name="tile_cast">Трансляция экрана</string>
+    <string name="tile_profiles">Профили</string>
+    <string name="tile_smart_pixels">Умные пиксели</string>
+    <string name="tile_screen_record">Запись экрана</string>
+    <string name="tile_screenshot">Снимок экрана</string>
+
+    <!-- Прозрачность неактивных значков -->
+    <string name="icon_idle_opacity_title">Прозрачность неактивных значков</string>
+
+    <!-- Автоматический режим «Не беспокоить» -->
+    <string name="auto_dnd_title">Автоматический режим «Не беспокоить»</string>
+    <string name="auto_dnd_summary">Автоматически включать режим «Не беспокоить» во время игры и восстанавливать прежние настройки после её завершения</string>
+
+    <!-- Настройка контроллера -->
+    <string name="mapper_press_button">Нажмите любую кнопку на контроллере или клавиатуре…</string>
+    <string name="mapper_add_point">Добавить точку нажатия</string>
+    <string name="mapper_delete_point">Удалить точку нажатия</string>
+    <string name="mapper_map_controls">Настроить управление</string>
+
+    <!-- Описания содержимого (специальные возможности) -->
+    <string name="cd_start_recording">Начать запись экрана</string>
+    <string name="cd_stop_recording">Остановить запись экрана</string>
+    <string name="cd_cancel_recording">Отменить обратный отсчёт до начала записи экрана</string>
+    <string name="cd_reject">Отклонить</string>
+    <string name="cd_accept">Принять</string>
+    <string name="cd_caller_photo">Фото звонящего</string>
+    <string name="cd_dismiss">Закрыть</string>
+    <string name="cd_edit_tiles">Изменить плитки</string>
+    <string name="cd_collapse">Свернуть</string>
+    <string name="cd_expand">Развернуть</string>
+
+    <!-- Оптимизация игр -->
+    <string name="game_optimization_title">Оптимизация при запуске</string>
+    <string name="game_memory_management_title">Умное управление памятью</string>
+    <string name="game_memory_management_summary">Автоматически очищать фоновые приложения при запуске игр</string>
+    <string name="game_cache_management_title">Управление кэшем</string>
+    <string name="game_cache_management_summary">Оптимизировать кэш игр для ускорения загрузки</string>
+    <string name="game_memory_boosted">Память оптимизирована</string>
+
+    <!-- Автоматическое определение игр -->
+    <string name="auto_game_detect_title">Автоматическое определение игр</string>
+    <string name="auto_game_detect_summary">Автоматически добавлять приложения, помеченные разработчиками как игры</string>
+
+    <!-- Басовые тактильные эффекты -->
+    <string name="pulse_bass_haptics_disabled_title">Отключить басовую вибрацию</string>
+    <string name="pulse_bass_haptics_disabled_summary">Автоматически отключать басовую вибрацию, если она включена</string>
+
+    <!-- Прицел -->
+    <string name="crosshair_settings_title">Настраиваемый прицел</string>
+    <string name="crosshair_settings_summary">Показывать на экране пользовательский прицел по центру</string>
+    <string name="tile_crosshair">Прицел</string>
+    <string name="crosshair_style_title">Стиль прицела</string>
+    <string name="crosshair_style_entry">Стиль %1$d</string>
+    <string name="crosshair_color_title">Цвет прицела</string>
+    <string name="crosshair_color_green">Зелёный</string>
+    <string name="crosshair_color_red">Красный</string>
+    <string name="crosshair_color_cyan">Голубой</string>
+    <string name="crosshair_color_yellow">Жёлтый</string>
+    <string name="crosshair_color_white">Белый</string>
+    <string name="crosshair_color_blue">Синий</string>
+    <string name="crosshair_size_title">Размер</string>
+    <string name="crosshair_opacity_title">Прозрачность</string>
+    <string name="crosshair_offset_x_title">Смещение по X</string>
+    <string name="crosshair_offset_y_title">Смещение по Y</string>
+    <string name="crosshair_reset_position_title">Сбросить положение</string>
+
+    <!-- Музыкальный проигрыватель -->
+    <string name="music_player_enabled_title">Управление музыкой в игре</string>
+    <string name="music_player_enabled_summary">Показывать глобальные элементы управления воспроизведением мультимедиа в плавающей боковой панели</string>
+    <string name="no_music_playing">Музыка не воспроизводится</string>
+    <string name="tap_to_play">Нажмите, чтобы начать воспроизведение</string>
+    <string name="panel_live">В эфире</string>
+    <string name="panel_controls">Управление</string>
+    <string name="panel_ping">Пинг DNS %1$s</string>
+    <string name="panel_ms">%1$d мс</string>
+    <string name="panel_mhz">%1$d МГц</string>
+    <string name="panel_temperature">%1$d °C</string>
+    <string name="panel_percent">%1$d%%</string>
+    <string name="panel_cpu">CPU</string>
+    <string name="panel_cpu_core">Ядро CPU %1$d</string>
+    <string name="panel_gpu">GPU</string>
+    <string name="panel_fps">FPS</string>
+    <string name="panel_ram">ОЗУ</string>
+    <string name="panel_battery">Батарея</string>
+    <string name="panel_cpu_details">Производительность CPU</string>
+    <string name="panel_fps_details">Частота кадров</string>
+    <string name="panel_ram_details">Использование памяти</string>
+    <string name="panel_battery_details">Расход за сессию</string>
+    <string name="panel_back_to_live">Назад к игровой панели</string>
+    <string name="panel_next_core">Показать следующее ядро CPU</string>
+    <string name="panel_cpu_tile_hint">Нажмите на CPU для переключения ядер. Удерживайте для подробностей.</string>
+    <string name="panel_current">Текущее</string>
+    <string name="panel_average">Среднее</string>
+    <string name="panel_minimum">Минимум</string>
+    <string name="panel_maximum">Максимум</string>
+    <string name="panel_duration">Длительность сессии</string>
+    <string name="panel_cpu_usage">Загрузка ядер</string>
+    <string name="panel_cpu_clock">Частота</string>
+    <string name="panel_cpu_offline">Отключено</string>
+    <string name="panel_cpu_no_cores">Ядра CPU недоступны на этом устройстве.</string>
+    <string name="panel_cpu_waiting">Определение ядер CPU…</string>
+    <string name="panel_cpu_no_usage">Данные о загрузке недоступны.</string>
+    <string name="panel_cpu_compare">Сравнить</string>
+    <string name="panel_cpu_remove_comparison">Убрать сравнение</string>
+    <plurals name="panel_cpu_cores">
+        <item quantity="one">%1$d ядро CPU</item>
+        <item quantity="few">%1$d ядра CPU</item>
+        <item quantity="many">%1$d ядер CPU</item>
+        <item quantity="other">%1$d ядра CPU</item>
+    </plurals>
+    <string name="panel_cpu_window">До 2 минут истории загрузки. Выберите ядро ниже для просмотра.</string>
+    <string name="panel_fps_value">%1$.1f FPS</string>
+    <string name="panel_fps_history">FPS в реальном времени</string>
+    <string name="panel_fps_waiting">Ожидание данных о частоте кадров</string>
+    <string name="panel_fps_dips">Просадки</string>
+    <string name="panel_fps_drop_legend" formatted="false">Падение минимум на 20% и 5 FPS относительно недавних значений</string>
+    <string name="panel_fps_session">Отчёты FPS за сессию</string>
+    <string name="panel_fps_recent_range">За 10 с: %1$.1f–%2$.1f FPS</string>
+    <string name="panel_frame_interval">Примерный интервал кадров</string>
+    <string name="panel_frame_interval_value">%1$.1f мс</string>
+    <string name="panel_frame_interval_unavailable">Оценок интервала кадров пока нет.</string>
+    <string name="panel_frame_interval_note">Рассчитано по заявленному FPS. Время отдельных кадров и равномерность вывода недоступны.</string>
+    <string name="panel_ram_history">Использование ОЗУ за сессию</string>
+    <string name="panel_ram_current">Память устройства</string>
+    <string name="panel_ram_used">Занято</string>
+    <string name="panel_ram_available">Доступно</string>
+    <string name="panel_ram_total">Всего</string>
+    <string name="panel_ram_peak">Пик за сессию</string>
+    <string name="panel_ram_low">Android сообщает о нехватке памяти.</string>
+    <string name="panel_ram_unavailable">Данные о памяти недоступны.</string>
+    <string name="panel_ram_source">Занятая память равна общему объёму ОЗУ за вычетом памяти, которую Android считает доступной.</string>
+    <string name="panel_battery_start">Начальный уровень</string>
+    <string name="panel_battery_drain">Замеченный расход батареи</string>
+    <string name="panel_battery_points">%1$d п.п.</string>
+    <string name="panel_battery_rate">Примерная скорость разряда</string>
+    <string name="panel_battery_rate_value">≈ %1$.1f п.п./ч</string>
+    <string name="panel_battery_rate_note">Скорость рассчитывается по текущему периоду без зарядки спустя 10 минут и при падении минимум на 2 процентных пункта.</string>
+    <string name="panel_battery_discharge_note">Падения в целых процентных пунктах, зафиксированные устройством без зарядки.</string>
+    <string name="panel_battery_partial">Периоды зарядки и пропуски в показаниях батареи исключены из замеченного расхода.</string>
+    <string name="panel_battery_plugged">Подключено внешнее питание</string>
+    <string name="panel_battery_history">Уровень батареи за сессию</string>
+    <string name="panel_battery_waiting">Уровень батареи недоступен.</string>
+    <string name="panel_chart_sample">%1$s · %2$s</string>
+    <string name="panel_chart_comparison">%1$s / %2$s</string>
+    <string name="panel_chart_readings">Точки графика производительности</string>
+    <string name="panel_chart_previous_sample">Предыдущее значение</string>
+    <string name="panel_chart_next_sample">Следующее значение</string>
+    <string name="panel_play">Воспроизвести</string>
+    <string name="panel_pause">Пауза</string>
+    <string name="panel_next">Следующий трек</string>
+    <string name="panel_previous">Предыдущий трек</string>
+</resources>

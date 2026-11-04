@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LMOFreeform</string>
+    <string name="freeform_window_controls">Управление окном</string>
+    <string name="freeform_back">Назад</string>
+    <string name="freeform_minimize">Свернуть</string>
+    <string name="freeform_restore_window">Восстановить окно</string>
+    <string name="freeform_fullscreen">Открыть во весь экран</string>
+    <string name="freeform_close">Закрыть</string>
+</resources>
