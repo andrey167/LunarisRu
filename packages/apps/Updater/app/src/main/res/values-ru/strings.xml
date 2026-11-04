@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">Обновление системы</string>
+
+    <!-- This is matched with system_update_settings_list_item_title
+         from the Settings app. -->
+    <string name="display_name">Обновления системы</string>
+
+    <!-- Directory where the update files will be downloaded and stored.
+         WARNING: The application can and will delete any unknown file. -->
+    <string name="download_path" translatable="false">/data/lunaris_updates/</string>
+
+    <!-- Directory where the downloads will be exported to.
+         The path is relative to the root of the external storage.-->
+    <string name="export_path" translatable="false">LunarisAOSP updates/</string>
+
+    <!--
+        Optional placeholders replaced at runtime:
+          {device} - Device name
+    -->
+    <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/Lunaris-AOSP/OTA/refs/heads/16.2/builds/{device}.json</string>
+    <string name="updater_server_url_vanilla" translatable="false">https://raw.githubusercontent.com/Lunaris-AOSP/OTA/refs/heads/16.2/builds/vanilla/{device}.json</string>
+
+    <string name="verification_failed_notification">Ошибка проверки</string>
+    <string name="verifying_download_notification">Проверка обновления</string>
+    <string name="downloading_notification">Скачивание</string>
+    <string name="download_paused_notification">Скачивание приостановлено</string>
+    <string name="download_waiting_wifi_notification">Ожидание Wi-Fi</string>
+    <string name="download_paused_error_notification">Ошибка скачивания</string>
+    <string name="download_completed_notification">Скачивание завершено</string>
+    <string name="download_starting_notification">Запуск скачивания</string>
+    <string name="download_switch_confirm_title">Приостановить активное скачивание?</string>
+    <string name="download_switch_confirm_message">Сейчас скачивается другое обновление. Запуск этого приостановит текущее скачивание.</string>
+    <string name="update_failed_notification">Ошибка обновления</string>
+    <string name="installation_suspended_notification">Установка приостановлена</string>
+
+    <string name="new_updates_found_title">Новые обновления</string>
+    <string name="new_updates_found_summary">Нажмите для просмотра доступных обновлений</string>
+
+    <string name="text_download_speed">%1$s, %2$s/с</string>
+
+    <string name="installing_update">Установка обновления системы</string>
+    <string name="installing_update_error">Ошибка установки</string>
+    <string name="installing_update_finished">Обновление ожидает перезагрузки</string>
+    <string name="finalizing_package">Завершение установки пакета</string>
+    <string name="preparing_ota_first_boot">Подготовка к первой загрузке</string>
+    <string name="dialog_prepare_zip_message">Предварительная подготовка обновления</string>
+    <string name="dialog_battery_low_title">Низкий заряд батареи</string>
+    <string name="dialog_battery_low_message_pct">Недостаточно заряда батареи. Для продолжения нужно не менее <xliff:g id="percent_discharging">%1$d</xliff:g>%% заряда или <xliff:g id="percent_charging">%2$d</xliff:g>%% при зарядке.</string>
+    <string name="dialog_scratch_mounted_message">
+        <![CDATA[
+        Выполните следующие команды и повторите обновление:\n
+- adb root\n
+- adb enable-verity\n
+- adb reboot
+        ]]>
+    </string>
+    <string name="dialog_scratch_mounted_title">Невозможно установить обновление при смонтированном OverlayFS</string>
+
+    <string name="reboot">Перезагрузить</string>
+
+    <string name="menu_preferences">Параметры обновления системы</string>
+    <string name="preferences_summary">Синхронизация, скачивание и установка</string>
+
+    <!-- Update check -->
+    <string name="check_for_updates">Проверить обновления</string>
+    <string name="checking_for_updates">Проверка обновлений</string>
+    <string name="check_your_internet_connection">Проверьте подключение к интернету</string>
+    <string name="updates_check_failed">Не удалось проверить обновления. Повторите попытку позже.</string>
+    <string name="header_last_updates_check_time">Последняя проверка: <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="header_last_updates_check">Последняя проверка: <xliff:g id="date" example="Jan 12">%1$s</xliff:g> (<xliff:g id="time" example="01:23">%2$s</xliff:g>)</string>
+
+    <!-- Background sync -->
+    <string name="pref_category_background_sync">Фоновая синхронизация</string>
+    <string name="menu_auto_updates_check">Периодически проверять обновления</string>
+    <string name="menu_auto_updates_check_summary">Проверять наличие обновлений в фоне</string>
+    <string name="menu_auto_updates_check_interval">Проверять каждые</string>
+    <string name="time_unit_day">День</string>
+    <string name="time_unit_week">Неделя</string>
+    <string name="time_unit_month">Месяц</string>
+
+    <!-- Download and installation -->
+    <string name="pref_category_download_install">Скачивание и установка</string>
+    <string name="menu_auto_download">Автоскачивание по Wi-Fi</string>
+    <string name="menu_auto_download_summary">Автоматически скачивать новые обновления по безлимитному Wi-Fi. Устанавливать можно вручную.</string>
+    <string name="menu_auto_download_summary_disabled">Включите периодическую проверку обновлений, чтобы использовать эту функцию</string>
+    <string name="menu_auto_delete_updates">Автоудаление обновлений</string>
+    <string name="menu_auto_delete_updates_summary">Удалять скачанные обновления после установки</string>
+    <string name="menu_stream_updates">Потоковая установка обновлений</string>
+    <string name="menu_stream_updates_summary">Устанавливать обновления во время скачивания. Отключите, чтобы сохранить пакеты для экспорта.</string>
+    <string name="menu_delete_update">Удалить</string>
+    <string name="menu_export_update">Экспортировать обновление</string>
+    <string name="menu_changelog_url" translatable="false">https://raw.githubusercontent.com/Lunaris-AOSP/OTA/refs/heads/16.2/changelogs/<xliff:g id="device_name">%1$s</xliff:g>.txt</string>
+    <string name="menu_view_downloads">Открыть загрузки <xliff:g id="brand_name" example="LunarisAOSP">%1$s</xliff:g></string>
+    <string name="menu_metered_network_warning">Предупреждение о тарифицируемой сети</string>
+    <string name="menu_metered_network_warning_summary">Предупреждать перед скачиванием по мобильному интернету</string>
+    <string name="menu_ab_perf_mode">Приоритет процесса обновления</string>
+    <string name="menu_ab_perf_mode_summary">Ускорить обновление за счёт производительности устройства</string>
+    <string name="menu_ab_perf_mode_summary_charging">Включается автоматически при зарядке от сети</string>
+    <string name="menu_update_recovery">Обновлять рекавери</string>
+    <string name="menu_update_recovery_summary">Обновлять раздел рекавери вместе с ОС</string>
+
+    <string name="snack_updates_found">Найдены новые обновления</string>
+    <string name="snack_no_updates_found">Новые обновления не найдены</string>
+    <string name="snack_download_failed">Не удалось скачать обновление. Проверьте подключение к интернету и повторите попытку позже.</string>
+    <string name="snack_download_verification_failed">Не удалось проверить обновление.</string>
+    <string name="snack_download_verified">Скачивание завершено.</string>
+
+    <string name="snack_update_not_installable">Это обновление нельзя установить поверх текущей сборки.</string>
+
+    <string name="header_android_version">Android <xliff:g id="version" example="16">%1$s</xliff:g></string>
+
+    <!-- Banner -->
+    <string name="brand_name" translatable="false">Lunaris AOSP</string>
+    <string name="header_build_version" translatable="false">Lunaris AOSP <xliff:g id="version" example="23.2">%1$s</xliff:g></string>
+    <string name="build_date">Дата сборки</string>
+    <string name="security_update">Обновление безопасности</string>
+    <string name="show_changelog">Последние изменения</string>
+    <string name="report_issues">Сообщить о проблеме</string>
+    <string name="report_issue_url" translatable="false">https://github.com/Lunaris-AOSP/issue_tracker</string>
+    <string name="header_review_updates">Обзоры обновлений и список изменений на</string>
+    <string name="header_download_url" translatable="false">download.lineageos.org</string>
+    <string name="found_bug">Нашли ошибку? Сообщите о ней по инструкции:</string>
+
+    <string name="updates_zero_state_title">Обновлений нет</string>
+    <string name="updates_zero_state_description">Новые сборки для этого устройства появятся здесь, когда станут доступны.</string>
+
+    <string name="list_build_version">Lunaris AOSP <xliff:g id="version" example="14.1">%1$s</xliff:g></string>
+    <string name="list_build_version_date">Lunaris AOSP <xliff:g id="version" example="14.1">%1$s</xliff:g> — <xliff:g id="date" example="July 11, 2017">%2$s</xliff:g></string>
+    <string name="list_update_size">Размер обновления: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">Обновление безопасности: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">Крупное обновление Android</string>
+    <string name="list_full_install">Полная установка: безопасно устанавливать поверх любой предыдущей сборки</string>
+    <string name="list_major_upgrade_recovery_install">Крупные обновления версии <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> необходимо устанавливать вручную. Подробности см. в инструкции для вашего устройства.</string>
+    <string name="list_downgrade_blocked">Эта сборка старше установленной системы и не может быть применена.</string>
+    <string name="list_download_progress_newer"><xliff:g id="filesize_without_unit" example="12.2">%1$s</xliff:g> из <xliff:g id="filesize_without_unit" example="310 MB">%2$s</xliff:g></string>
+    <string name="list_download_progress_eta_newer"><xliff:g id="filesize_without_unit" example="12.2">%1$s</xliff:g> из <xliff:g id="filesize_without_unit" example="310 MB">%2$s</xliff:g> (<xliff:g id="eta" example="3 minutes left">%3$s</xliff:g>)</string>
+    <string name="list_verifying_update">Проверка обновления</string>
+    <string name="see_more">Показать ещё %1$d</string>
+    <string name="see_less">Скрыть</string>
+
+    <string name="action_download">Скачать</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_resume">Продолжить</string>
+    <string name="action_install">Установить</string>
+    <string name="action_info">Подробнее</string>
+    <string name="action_open_guide">Открыть инструкцию</string>
+    <string name="action_delete">Удалить</string>
+
+    <string name="confirm_cancel_dialog_title">Отменить скачивание</string>
+    <string name="confirm_cancel_dialog_message">Отменить скачивание и удалить файл?</string>
+
+    <string name="confirm_delete_dialog_title">Удалить файл</string>
+    <string name="confirm_delete_dialog_message">Удалить выбранный файл обновления?</string>
+
+    <string name="apply_update_dialog_title">Применить обновление</string>
+    <string name="apply_update_dialog_message">Вы собираетесь установить <xliff:g id="update_name">%1$s</xliff:g>.\n\nЕсли нажать <xliff:g id="ok">%2$s</xliff:g>, устройство перезагрузится в режим рекавери для установки обновления.\n\nПримечание: для этой функции требуется совместимое рекавери, иначе обновления придётся устанавливать вручную.</string>
+    <string name="apply_update_dialog_message_ab">Вы собираетесь установить <xliff:g id="update_name">%1$s</xliff:g>.\n\nЕсли нажать <xliff:g id="ok">%2$s</xliff:g>, установка начнётся в фоновом режиме.\n\nПосле завершения будет предложено перезагрузить устройство.</string>
+
+    <string name="cancel_installation_dialog_title">Отменить установку</string>
+    <string name="cancel_installation_dialog_message">Отменить обновление системы?</string>
+
+    <string name="label_download_url">URL скачивания</string>
+
+    <string name="dialog_export_title">Экспорт обновления</string>
+    <string name="notification_export_success">Обновление экспортировано</string>
+    <string name="notification_export_fail">Ошибка экспорта</string>
+    <string name="toast_already_exporting">Обновление уже экспортируется</string>
+    <string name="toast_export_started">Экспорт начат</string>
+
+    <string name="update_over_metered_network_title">Предупреждение</string>
+    <string name="update_over_metered_network_message">Вы собираетесь скачать пакет обновления через тарифицируемую сеть, что может привести к большому расходу трафика. Продолжить?</string>
+
+    <string name="blocked_update_dialog_title">Обновление заблокировано</string>
+    <string name="blocked_update_dialog_message">Это обновление нельзя установить через приложение обновления. Подробности см. по адресу <xliff:g id="info_url">%1$s</xliff:g>.</string>
+    <string name="blocked_update_info_url" translatable="false">https://crdroid.net/<xliff:g id="device_name">%1$s</xliff:g>/12/install</string>
+
+    <string name="blocked_update_dialog_title_downgrade">Понижение версии заблокировано</string>
+    <string name="blocked_update_dialog_message_downgrade">Это обновление старше текущей системы и не может быть установлено.</string>
+
+    <string name="export_channel_title">Завершение экспорта</string>
+    <string name="new_updates_channel_title">Новые обновления</string>
+    <string name="ongoing_channel_title">Текущие загрузки</string>
+    <string name="update_failed_channel_title">Ошибка обновления</string>
+
+    <string name="local_update_import">Установить локальное обновление</string>
+    <string name="local_update_import_summary">Выберите файл обновления для установки</string>
+    <string name="local_update_import_progress">Импорт локального обновления\u2026</string>
+    <string name="local_update_import_success_title">Обновление импортировано</string>
+    <string name="local_update_import_success_message">Дата сборки: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nНажмите на импортированное обновление, чтобы увидеть доступные действия.</string>
+    <string name="local_update_import_failure">Не удалось импортировать локальное обновление</string>
+    <string name="local_update_name">Локальное обновление</string>
+
+    <!-- Updater -->
+    <string name="updater_link_telegram">Telegram</string>
+    <string name="updater_link_donate">Пожертвовать</string>
+    <string name="updater_link_forum">Форум</string>
+    <string name="updater_build_unofficial">Неофициальная</string>
+    <string name="updater_maintainer_by">сопровождающий: <xliff:g id="maintainer" example="Ghosuto">%1$s</xliff:g></string>
+    <string name="navigate_back">Назад</string>
+    <string name="updater_installed_version">Установленная версия</string>
+    <string name="updater_updates">Обновления</string>
+    <string name="updater_updates_summary">Поддерживайте устройство в актуальном состоянии.</string>
+    <string name="updater_tools">Управление обновлениями</string>
+    <string name="updater_community">Сообщество</string>
+    <string name="updater_available_builds">Доступные сборки</string>
+    <string name="updater_preferences_title">Параметры обновления</string>
+    <string name="updater_preferences_description">Выберите, как устройство проверяет и устанавливает обновления.</string>
+    <string name="updater_never_checked">Проверки ещё не проводились</string>
+    <string name="updater_expand_update">Показать сведения об обновлении</string>
+    <string name="updater_collapse_update">Скрыть сведения об обновлении</string>
+    <string name="updater_expanded">Развёрнуто</string>
+    <string name="updater_collapsed">Свёрнуто</string>
+    <string name="updater_more_actions">Другие действия с обновлением</string>
+</resources>

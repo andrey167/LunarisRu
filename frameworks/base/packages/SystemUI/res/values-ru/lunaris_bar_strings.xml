@@ -2,7 +2,7 @@
 <!-- Copyright (C) 2024-2026 Lunaris AOSP -->
 <resources>
     <string name="lunaris_bar_auto_brightness">Автояркость</string>
-    <string name="lunaris_bar_barcode_error">Этот контент не может быть закодирован в выбранном формате.</string>
+    <string name="lunaris_bar_barcode_error">Невозможно закодировать это содержимое в выбранном формате.</string>
     <string name="lunaris_bar_charging">Зарядка</string>
     <string name="lunaris_bar_minutes_value">%1$d мин</string>
     <string name="lunaris_bar_no_shortcuts">Добавьте приложения, контакты или действия в настройках LunarisBar.</string>
@@ -13,17 +13,48 @@
     <string name="lunaris_bar_start_timer">Запустить таймер</string>
     <string name="lunaris_bar_title">LunarisBar</string>
     <string name="lunaris_bar_widget_unavailable">Этот виджет недоступен. Добавьте его снова в настройках LunarisBar.</string>
-    <string name="lunaris_bar_screen_sharing">Запись / трансляция экрана</string>
+    <string name="lunaris_bar_screen_sharing">Демонстрация экрана</string>
     <string name="lunaris_bar_privacy">Камера и микрофон</string>
     <string name="lunaris_bar_privacy_settings">Настройки конфиденциальности</string>
     <string name="lunaris_bar_battery_settings">Настройки батареи</string>
     <string name="lunaris_bar_settings">Настройки</string>
     <string name="lunaris_bar_answer">Ответить</string>
-    <string name="lunaris_bar_end_call">Завершить вызов</string>
-    <string name="lunaris_bar_swipe_dismiss">Смахните, чтобы скрыть</string>
-    <string name="lunaris_bar_night_colors">Изменить цвета темной темы</string>
+    <string name="lunaris_bar_end_call">Завершить</string>
+    <string name="lunaris_bar_reply">Ответить</string>
+    <string name="lunaris_bar_send_reply">Отправить</string>
+    <plurals name="lunaris_bar_notification_count_a11y">
+        <item quantity="one">%1$d уведомление</item>
+        <item quantity="few">%1$d уведомления</item>
+        <item quantity="many">%1$d уведомлений</item>
+        <item quantity="other">%1$d уведомления</item>
+    </plurals>
+    <string name="lunaris_bar_swipe_dismiss">Смахните, чтобы закрыть</string>
+    <string name="lunaris_bar_night_colors">Изменить цвета тёмной темы</string>
     <string name="lunaris_bar_palette_day">Палитра светлой темы</string>
-    <string name="lunaris_bar_palette_night">Палитра темной темы</string>
+    <string name="lunaris_bar_palette_night">Палитра тёмной темы</string>
     <string name="lunaris_bar_media_favorite">Избранное</string>
-    <string name="lunaris_bar_media_output">Вывод аудио</string>
+    <string name="lunaris_bar_media_output">Вывод звука</string>
+    <string name="lunaris_bar_unmute">Включить звук</string>
+    <string name="lunaris_bar_mute">Выключить звук</string>
+    <string name="lunaris_bar_silent_mode">Без звука</string>
+    <string name="lunaris_bar_vibrate_mode">Вибрация</string>
+    <string name="lunaris_bar_ring_mode">Звук</string>
+    <string name="lunaris_bar_dnd_turn_off">Выключить</string>
+    <string name="lunaris_bar_end_route">Завершить маршрут</string>
+    <string name="lunaris_bar_speaker">Динамик</string>
+    <string name="lunaris_bar_record_call">Запись</string>
+    <string name="lunaris_bar_stop_recording">Остановить запись</string>
+    <string name="lunaris_bar_message">Сообщение</string>
+    <string name="lunaris_bar_live_confirmed">Подтверждено</string>
+    <string name="lunaris_bar_live_preparing">Готовится</string>
+    <string name="lunaris_bar_live_on_the_way">В пути</string>
+    <string name="lunaris_bar_live_delivered">Доставлено</string>
+    <string name="lunaris_bar_live_finding">Поиск водителя</string>
+    <string name="lunaris_bar_live_picking_up">Водитель в пути</string>
+    <string name="lunaris_bar_live_in_trip">В поездке</string>
+    <string name="lunaris_bar_live_arrived">Водитель на месте</string>
+    <string name="lunaris_bar_live_time">Время</string>
+    <string name="lunaris_bar_live_distance">Расстояние</string>
+    <string name="lunaris_bar_live_arrival">Прибытие</string>
+    <string name="lunaris_bar_live_pin">PIN-код</string>
 </resources>

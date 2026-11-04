@@ -1,0 +1,23 @@
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="extra_info_no_alarm">Нет будильника</string>
+    <string name="extra_info_charged">Заряжено</string>
+    <string name="extra_info_charging">Зарядка</string>
+    <string name="extra_info_not_charging">Не заряжается</string>
+    <string name="extra_info_no_media">Нет медиа</string>
+    <string name="extra_info_no_events">Нет предстоящих событий</string>
+    <string name="extra_info_no_lyrics">Нет текста песни</string>
+    <string name="extra_info_weather_unavailable">Погода недоступна</string>
+    <string name="extra_info_previous">Предыдущий трек</string>
+    <string name="extra_info_next">Следующий трек</string>
+    <string name="extra_info_play_pause">Воспроизвести или пауза</string>
+    <string name="extra_info_bt_no_device">Bluetooth</string>
+    <string name="extra_info_bt_off">Bluetooth выключен</string>
+    <string name="extra_info_bt_not_connected">Не подключено</string>
+    <string name="extra_info_bt_connected">Подключено</string>
+    <string name="extra_info_bt_connected_level">Подключено · <xliff:g id="level" example="80%">%1$s</xliff:g></string>
+    <string name="extra_info_bt_charging_level">Зарядка · <xliff:g id="level" example="80%">%1$s</xliff:g></string>
+    <string name="extra_info_ringer_silent">Без звука</string>
+    <string name="extra_info_ringer_vibrate">Вибрация</string>
+    <string name="extra_info_ringer_normal">Звонок</string>
+    <string name="extra_info_ringer_dnd">Не беспокоить</string>
+</resources>

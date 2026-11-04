@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2024-2026 Lunaris AOSP
+     SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="store_tab_udfps">UDFPS</string>
+    <string name="store_udfps_customization">Настройка отпечатка пальца</string>
+    <string name="udfps_headline">Оставьте свой след.</string>
+    <string name="udfps_intro">Ваш отпечаток — ваши правила.</string>
+    <string name="udfps_lock_screen">Экран блокировки</string>
+    <string name="udfps_aod">Always-on</string>
+    <string name="udfps_hold_hint">Коснитесь и удерживайте датчик</string>
+    <string name="udfps_play">Воспроизвести анимацию</string>
+    <string name="udfps_preview_description">Предпросмотр датчика отпечатка пальца на экране блокировки</string>
+    <string name="udfps_size">Размер анимации</string>
+    <string name="udfps_position">Положение по вертикали</string>
+    <string name="udfps_percent">%d%%</string>
+    <string name="udfps_dp" translatable="false">%+d dp</string>
+    <string name="udfps_centered">По центру</string>
+    <string name="udfps_reset_animation">Сбросить размер и положение</string>
+    <string name="udfps_need_animation">Примените анимацию ниже, чтобы настроить её.</string>
+    <string name="udfps_animation_off">Включите анимацию отпечатка пальца, чтобы настроить её.</string>
+    <string name="udfps_animation_enabled">Анимация отпечатка пальца</string>
+    <string name="udfps_animation_enabled_summary">Анимация при касании датчика</string>
+    <string name="udfps_custom_image">Своё изображение</string>
+    <string name="udfps_custom_image_summary">Использовать картинку или GIF в качестве значка</string>
+    <string name="udfps_custom_image_active">Отображается вместо значка темы</string>
+    <string name="udfps_remove_image">Удалить своё изображение</string>
+    <string name="udfps_show_on_aod">Показывать значок на Always-on display</string>
+    <string name="udfps_show_on_aod_summary">Использовать ваш значок вместо стандартного контура</string>
+    <string name="udfps_show_on_aod_unavailable">Сначала выберите значок</string>
+    <string name="udfps_icons">Значки</string>
+    <string name="udfps_animations">Анимации</string>
+    <string name="udfps_default_icon">Использовать стандартный значок</string>
+    <string name="udfps_default_animation">Использовать стандартную анимацию</string>
+    <string name="udfps_search_icons">Поиск значков</string>
+    <string name="udfps_search_animations">Поиск анимаций</string>
+    <string name="udfps_no_themes">Показывать нечего</string>
+    <string name="udfps_image_applied">Своё изображение применено</string>
+    <string name="udfps_image_too_large">Анимированные изображения могут весить до 2 МБ</string>
+    <string name="udfps_image_failed">Не удалось использовать это изображение. Попробуйте другое.</string>
+    <string name="udfps_save_failed">Не удалось сохранить изменение. Повторите попытку.</string>
+</resources>

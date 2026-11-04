@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2015 The Android Open Source Project
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+         http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Swipe to delete conversation -->
+    <string name="swipe_to_delete_conversation_pref_title">Свайп для удаления</string>
+    <string name="swipe_to_delete_conversation_pref_summary">Проведите вправо, чтобы удалить беседу</string>
+
+    <!-- Notification channel -->
+    <string name="notification_channel_messages_title">Сообщения</string>
+
+    <!-- Start new chat button on the main screen -->
+    <string name="start_chat">Начать чат</string>
+
+    <string name="attachment_camera">Камера</string>
+    <string name="attachment_gallery">Галерея</string>
+
+    <string name="more_options">Дополнительно</string>
+
+    <string name="scroll_to_newest_message">Прокрутить к новому сообщению</string>
+
+    <!-- Message search -->
+    <string name="search_messages_hint">Поиск сообщений</string>
+    <string name="search_messages_content_description">Поиск сообщений</string>
+    <string name="search_conversations_section">Беседы</string>
+    <string name="search_messages_section">Сообщения</string>
+    <string name="search_empty_prompt">Поиск по контактам, номерам телефонов или сообщениям</string>
+    <string name="search_no_results">Нет результатов по запросу «<xliff:g id="query">%1$s</xliff:g>»</string>
+    <string name="search_clear_content_description">Очистить поиск</string>
+
+    <!-- Notifications & Bubbles -->
+    <string name="notification_mark_as_read">Отметить как прочитанное</string>
+    <string name="notification_self_name">Вы</string>
+    <string name="bubble_settings_pref_title">Пузыри</string>
+    <string name="bubble_settings_pref_summary">Выберите беседы, которые могут отображаться в виде плавающих пузырей</string>
+
+    <!-- Auto-delete OTPs -->
+    <string name="auto_delete_otps_pref_title">Удалять одноразовые коды через 24 ч</string>
+    <string name="auto_delete_otps_pref_summary">Автоматически удалять коды подтверждения старше 24 часов</string>
+
+    <!-- Pinch-to-zoom conversation text -->
+    <string name="pinch_zoom_pref_title">Масштабирование текста жестом</string>
+    <string name="pinch_zoom_pref_summary">Сведите или разведите два пальца в беседе, чтобы изменить размер текста</string>
+    <string name="message_text_zoom_indicator"><xliff:g id="percent">%1$d</xliff:g>%%</string>
+
+    <!-- Pin conversations -->
+    <string name="action_pin">Закрепить</string>
+    <string name="action_unpin">Открепить</string>
+    <string name="pinned_toast_message">Закреплено: <xliff:g id="count">%1$d</xliff:g></string>
+    <string name="unpinned_toast_message">Откреплено: <xliff:g id="count">%1$d</xliff:g></string>
+    <string name="pinned_conversation_content_description">Закреплено</string>
+
+    <!-- Fast photo send -->
+    <string name="fast_photo_send_pref_title">Быстрая отправка фото</string>
+    <string name="fast_photo_send_pref_summary">Снижать разрешение и размер фото для более быстрой отправки MMS</string>
+
+    <string name="action_copy_otp">Копировать «<xliff:g id="code">%1$s</xliff:g>»</string>
+    <string name="otp_copied_label">Скопировано</string>
+
+    <string name="action_mark_as_read">Отметить как прочитанное</string>
+    <string name="action_mark_as_unread">Отметить как непрочитанное</string>
+    <string name="action_mark_all_as_read">Отметить всё как прочитанное</string>
+    <string name="marked_read_toast_message">Отмечено прочитанными: <xliff:g id="count">%1$d</xliff:g></string>
+    <string name="marked_unread_toast_message">Отмечено непрочитанными: <xliff:g id="count">%1$d</xliff:g></string>
+    <string name="marked_all_read_toast_message">Все сообщения отмечены как прочитанные</string>
+
+    <string name="unknown_sender_banner_title">Сохранить <xliff:g id="sender">%1$s</xliff:g>?</string>
+    <string name="unknown_sender_banner_body">Этого отправителя нет в ваших контактах</string>
+    <string name="unknown_sender_banner_dismiss">Закрыть</string>
+</resources>

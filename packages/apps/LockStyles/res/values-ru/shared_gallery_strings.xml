@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shared_title">Обзор</string>
+    <string name="shared_open">Обзор общих экранов блокировки</string>
+    <string name="shared_summary">Экраны блокировки и часы, созданные другими пользователями. Добавьте понравившийся вариант и настройте под себя.</string>
+    <string name="shared_search">Поиск оформлений</string>
+    <string name="shared_search_clear">Очистить поиск</string>
+    <string name="shared_all">Все</string>
+    <string name="shared_sort_newest">Сначала новые</string>
+    <string name="shared_sort_downloads">Больше всего загрузок</string>
+    <string name="shared_sort_stars">Больше всего звёзд</string>
+    <string name="shared_star">Поставить звезду</string>
+    <string name="shared_starred">В избранном</string>
+    <string name="shared_star_count">%1$s · %2$s</string>
+    <string name="shared_counts_description">%1$s, %2$s, %3$s</string>
+    <plurals name="shared_downloads">
+        <item quantity="one">%1$s загрузка</item>
+        <item quantity="few">%1$s загрузки</item>
+        <item quantity="many">%1$s загрузок</item>
+        <item quantity="other">%1$s загрузки</item>
+    </plurals>
+    <plurals name="shared_stars">
+        <item quantity="one">%1$s звезда</item>
+        <item quantity="few">%1$s звезды</item>
+        <item quantity="many">%1$s звёзд</item>
+        <item quantity="other">%1$s звезды</item>
+    </plurals>
+    <string name="shared_kind_lock_screen">Экран блокировки</string>
+    <string name="shared_kind_clock">Часы</string>
+    <string name="shared_kind_clock_summary">Добавляет эти часы в копию вашего текущего экрана блокировки.</string>
+    <string name="shared_author">автор: %1$s</string>
+    <string name="shared_design_description">%1$s от %2$s</string>
+    <string name="shared_design_added">Добавлено</string>
+    <string name="shared_add">Добавить</string>
+    <string name="shared_adding">Добавление…</string>
+    <string name="shared_view">Просмотр</string>
+    <string name="shared_added">Добавлено на ваши экраны блокировки</string>
+    <string name="shared_unlock">Разблокируйте телефон, чтобы добавить оформление</string>
+    <string name="shared_retry">Повторить</string>
+    <string name="shared_offline">Не удалось обновить. Показаны сохранённые оформления.</string>
+    <string name="shared_error_title">Не удалось загрузить оформления</string>
+    <string name="shared_error_summary">Проверьте подключение к интернету и повторите попытку.</string>
+    <string name="shared_unsupported_title">Требуется обновление</string>
+    <string name="shared_unsupported_summary">Для этих оформлений требуется более новая версия прошивки.</string>
+    <string name="shared_empty_title">Оформлений пока нет</string>
+    <string name="shared_empty_summary">Станьте первым, кто поделится экраном блокировки.</string>
+    <string name="shared_no_results">По вашему запросу ничего не найдено</string>
+    <plurals name="shared_hidden">
+        <item quantity="one">Для %1$d оформления требуется более новая версия прошивки.</item>
+        <item quantity="few">Для %1$d оформлений требуется более новая версия прошивки.</item>
+        <item quantity="many">Для %1$d оформлений требуется более новая версия прошивки.</item>
+        <item quantity="other">Для %1$d оформления требуется более новая версия прошивки.</item>
+    </plurals>
+    <string name="shared_add_error">Не удалось добавить это оформление. Проверьте подключение и свободное место. Библиотека шрифтов также вмещает до 32 шрифтов.</string>
+    <string name="shared_share">Поделиться своим оформлением</string>
+    <string name="shared_share_summary">Смахните вниз по экрану блокировки, чтобы сохранить его в файл, затем следуйте инструкциям на GitHub для отправки.\n\nФайл включает ваши фото обоев, пользовательский текст, изображения и шрифты. Все смогут их видеть и скачивать, поэтому делитесь только тем, что создали сами или имеете право распространять.</string>
+    <string name="shared_share_continue">Открыть инструкцию</string>
+</resources>

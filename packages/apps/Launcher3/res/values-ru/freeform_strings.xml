@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Lunaris AOSP. SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="freeform_layout_title">Свободный макет</string>
+    <string name="freeform_layout_summary">Размещайте, изменяйте размер и поворачивайте приложения, папки и виджеты в любом месте главного экрана. Сетка сохранится и вернётся после отключения.</string>
+    <string name="batch_edit_freeform">Свободное окно</string>
+    <string name="freeform_back">Назад</string>
+    <string name="freeform_size">Размер выбранных приложений</string>
+    <string name="freeform_size_percent">Размер: %1$d%%</string>
+    <string name="freeform_reset">Сбросить до сетки</string>
+    <string name="freeform_frame_name">Переместить, изменить размер или повернуть: %1$s</string>
+    <string name="freeform_increase_size">Увеличить размер</string>
+    <string name="freeform_decrease_size">Уменьшить размер</string>
+    <string name="freeform_rotate_left">Повернуть влево</string>
+    <string name="freeform_rotate_right">Повернуть вправо</string>
+    <string name="freeform_item_rotated">Повёрнуто на %1$d°</string>
+    <string name="freeform_item_updated">Положение и размер обновлены</string>
+</resources>

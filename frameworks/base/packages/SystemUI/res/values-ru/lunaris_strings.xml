@@ -7,6 +7,8 @@
 
     <string name="lunaris_qs_brightness_slider">Яркость</string>
     <string name="lunaris_qs_volume_slider">Громкость</string>
+    <string name="lunaris_qs_brightness_tile">Управление яркостью (2×2)</string>
+    <string name="lunaris_qs_volume_tile">Управление громкостью (2×2)</string>
     <string name="lunaris_qs_flashlight_slider">Ползунок фонарика</string>
     <string name="lunaris_qs_flashlight_slider_hint">Нажмите для переключения. Удерживайте и перетаскивайте для регулировки яркости.</string>
     <string name="lunaris_qs_slider_rotate_horizontal">Сделать ползунок горизонтальным</string>
@@ -53,9 +55,17 @@
 
     <!-- Disable stacked mobile icons -->
     <string name="disable_stacked_mobile_icons_title">Отключить объединенный значок данных</string>
+    
+    <string name="status_bar_small_network_type_title">Small network type icon</string>
 
     <!-- 4G icon instead LTE -->
     <string name="fourg_icon_title">Значок 4G</string>
+
+    <!-- 5G SA icon -->
+    <string name="status_bar_fiveg_sa_icon_title">Индикатор 5G</string>
+    <string name="status_bar_fiveg_sa_icon_default">По умолчанию (5G SA)</string>
+    <string name="status_bar_fiveg_sa_icon_plus">5G+</string>
+    <string name="status_bar_fiveg_sa_icon_only">5G</string>
 
     <!-- Weather -->
     <string name="weather_condition_clouds">Облачно</string>
@@ -95,6 +105,27 @@
 
     <!-- Button to restart SystemUI, within the Restart Options dialog -->
     <string name="global_action_restart_systemui">SystemUI</string>
+    <string name="power_menu_options">Параметры питания</string>
+    <string name="power_menu_choice_systemui">Перезапустить SystemUI</string>
+    <string name="power_menu_choice_systemui_description">Быстро — перезапускает только интерфейс</string>
+    <string name="power_menu_choice_system">Перезагрузить устройство</string>
+    <string name="power_menu_choice_system_description">Полная перезагрузка</string>
+    <string name="power_menu_choice_recovery">Перезагрузка в Recovery</string>
+    <string name="power_menu_choice_recovery_description">Загружает напрямую в режим восстановления (Recovery)</string>
+    <string name="power_menu_choice_bootloader">Перезагрузка в Bootloader</string>
+    <string name="power_menu_choice_bootloader_description">Загружает в режим загрузчика (Bootloader)</string>
+    <string name="power_menu_choice_fastboot">Перезагрузка в Fastbootd</string>
+    <string name="power_menu_choice_fastboot_description">Загружает в режим fastbootd</string>
+    <string name="power_menu_choice_download">Перезагрузка в режим загрузки</string>
+    <string name="power_menu_choice_download_description">Загружает в режим загрузки (Download)</string>
+    <string name="power_menu_restart_options">Параметры перезагрузки</string>
+    <string name="power_menu_more_actions">Другие действия</string>
+    <string name="power_menu_slide_to_power_off">Сдвиньте для выключения</string>
+    <string name="power_menu_slide_to_recovery">Сдвиньте для входа в Recovery</string>
+    <string name="power_menu_slide_to_bootloader">Сдвиньте для входа в Bootloader</string>
+    <string name="power_menu_slide_to_restart">Сдвиньте для перезагрузки</string>
+    <string name="power_menu_slide_up">Сдвиг вверх: %1$s</string>
+    <string name="power_menu_slide_down">Сдвиг вниз: %1$s</string>
 
     <!-- On The Go -->
     <string name="onthego_notif_ticker">Режим On-The-Go активирован</string>
@@ -325,12 +356,22 @@
     <string name="ax_dynamic_bar_sports_final">Матч окончен</string>
     <string name="ax_dynamic_bar_sports_halftime">Перерыв</string>
     <string name="ax_dynamic_bar_sports_upcoming">Предстоящий</string>
+    <string name="ax_dynamic_bar_notification">Уведомление</string>
+    <string name="ax_dynamic_bar_sensitive_content">Конфиденциальное содержимое</string>
 
     <!-- Screenshot -->
     <string name="quick_settings_screenshot_label">Снимок экрана</string>
 
     <!-- Sleep Mode -->
     <string name="quick_settings_sleep_mode_label">Режим сна</string>
+
+    <!-- Blur QS tile -->
+    <string name="quick_settings_blur_label">Размытие</string>
+    <string name="quick_settings_blur_strength_title">Сила размытия</string>
+    <string name="quick_settings_blur_strength_value"><xliff:g id="percent" example="23">%1$d</xliff:g>%%</string>
+    <string name="quick_settings_blur_reset">Сбросить</string>
+    <string name="quick_settings_blur_turn_on">Включить</string>
+    <string name="quick_settings_blur_turn_off">Выключить</string>
 
     <!-- Wifi Standard. -->
     <string name="status_bar_wifi_standard">Стандарт Wi-Fi</string>
@@ -392,6 +433,17 @@
     <string name="dynamic_island_event_recording">Аудиозапись</string>
     <string name="dynamic_island_event_paused">Приостановлено</string>
     <string name="dynamic_island_event_saved">Сохранено</string>
+    <string name="dynamic_island_weather_alert">Погодное предупреждение</string>
+    <string name="dynamic_island_weather_notice_source">По данным прогноза, не официальное оповещение</string>
+    <string name="dynamic_island_weather_feels_like">Ощущается как <xliff:g id="temperature" example="36">%1$s</xliff:g></string>
+    <string name="dynamic_island_weather_low">Мин. <xliff:g id="temperature" example="25">%1$s</xliff:g></string>
+    <string name="dynamic_island_weather_high">Макс. <xliff:g id="temperature" example="35">%1$s</xliff:g></string>
+    <string name="dynamic_island_calendar_no_events">Нет предстоящих событий</string>
+    <string name="dynamic_island_steps">Шаги</string>
+    <string name="dynamic_island_steps_count"><xliff:g id="count" example="8,921">%1$s</xliff:g> шагов</string>
+    <string name="dynamic_island_recent_apps">Недавние приложения</string>
+    <string name="dynamic_island_recent_apps_count">Запущено: <xliff:g id="count" example="3">%1$d</xliff:g></string>
+    <string name="dynamic_island_recent_apps_close">Закрыть <xliff:g id="app_name" example="Calculator">%1$s</xliff:g></string>
     <string name="lunaris_qs_tile_folder">Папка плиток</string>
     <string name="lunaris_qs_folder_open">Открыть папку плиток</string>
     <string name="lunaris_qs_folder_edit">Изменить папку плиток</string>
@@ -403,4 +455,34 @@
     <string name="lunaris_qs_folder_empty">Добавьте плитки через редактор быстрых настроек</string>
     <string name="lunaris_qs_folder_shape_panel">Использовать форму панели</string>
     <string name="lunaris_qs_folder_resize_hint">Выберите плитку, затем перетащите ее угол для изменения размера. Нажмите на угол, чтобы изменить ширину.</string>
+    <string name="lockscreen_app_shortcut_start">Приложение экрана блокировки 1</string>
+    <string name="lockscreen_app_shortcut_end">Приложение экрана блокировки 2</string>
+    <string name="lockscreen_app_open">Открыть <xliff:g id="app_name" example="Calculator">%1$s</xliff:g></string>
+    <string name="lockscreen_app_unlock_to_open">Разблокируйте, чтобы открыть <xliff:g id="app_name" example="Calculator">%1$s</xliff:g></string>
+    
+    <!-- File Dock -->
+    <string name="file_dock_title">File Dock</string>
+    <string name="file_dock_handle_description">Открыть File Dock</string>
+    <string name="file_dock_drop_here">Отпустите, чтобы сохранить</string>
+    <string name="file_dock_empty">Перетащите текст, изображения или файлы на край панели, чтобы сохранить их здесь</string>
+    <string name="file_dock_hint">Нажмите для копирования · Удерживайте для перетаскивания в приложение</string>
+    <string name="file_dock_paste">Добавить из буфера обмена</string>
+    <string name="file_dock_clear_all">Очистить всё</string>
+    <string name="file_dock_close">Закрыть</string>
+    <string name="file_dock_remove">Удалить</string>
+    <string name="file_dock_text_item">Текст</string>
+    <string name="file_dock_copied">Скопировано в буфер обмена</string>
+    <string name="file_dock_clipboard_empty">Буфер обмена пуст</string>
+    <plurals name="file_dock_added">
+        <item quantity="one">В File Dock добавлен %d элемент</item>
+        <item quantity="few">В File Dock добавлено %d элемента</item>
+        <item quantity="many">В File Dock добавлено %d элементов</item>
+        <item quantity="other">В File Dock добавлено %d элемента</item>
+    </plurals>
+    <string name="file_dock_add_failed">Не удалось добавить в File Dock</string>
+
+    <!-- Link Cleaner -->
+    <string name="copy_clean">Копировать (очищенную)</string>
+    <string name="link_cleaner_cleaning">Очистка ссылки\u2026</string>
+    <string name="link_cleaner_open_failed">Ошибка при открытии ссылки в браузере</string>
 </resources>

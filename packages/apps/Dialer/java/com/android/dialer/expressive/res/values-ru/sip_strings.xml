@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sip_title">SIP-аккаунты</string>
+    <string name="sip_settings_summary">Настройка интернет-звонков через SIP-провайдера или офисную АТС</string>
+    <string name="sip_empty">Добавьте данные аккаунта от вашего SIP-провайдера, чтобы начать звонить.</string>
+    <string name="sip_receive_calls">Принимать SIP-вызовы</string>
+    <string name="sip_receive_calls_summary">Поддерживать регистрацию включённых аккаунтов в фоне</string>
+    <string name="sip_listening">Ожидание входящих SIP-вызовов</string>
+    <string name="sip_add_account">Добавить SIP-аккаунт</string>
+    <string name="sip_edit_account">Изменить SIP-аккаунт</string>
+    <string name="sip_label">Название аккаунта (необязательно)</string>
+    <string name="sip_username">Имя пользователя</string>
+    <string name="sip_password">Пароль</string>
+    <string name="sip_host">SIP-сервер</string>
+    <string name="sip_port">Порт</string>
+    <string name="sip_proxy">Исходящий прокси (необязательно)</string>
+    <string name="sip_transport">Транспорт</string>
+    <string name="sip_account_enabled">Включить %1$s</string>
+    <string name="sip_default">SIP-аккаунт по умолчанию</string>
+    <string name="sip_set_default">Использовать по умолчанию для SIP-вызовов</string>
+    <string name="sip_remove_account">Удалить SIP-аккаунт?</string>
+    <string name="sip_remove_account_detail">%1$s будет удалён из этой звонилки.</string>
+    <string name="sip_android_accounts">Аккаунты вызовов Android</string>
+    <string name="sip_android_accounts_summary">Разрешить SIP-аккаунту совершать и принимать вызовы</string>
+    <string name="sip_disabled">Отключено</string>
+    <string name="sip_telecom_disabled">Включите в аккаунтах вызовов Android</string>
+    <string name="sip_ready">Доступен для исходящих вызовов</string>
+    <string name="sip_registering">Регистрация…</string>
+    <string name="sip_registered">Зарегистрирован</string>
+    <string name="sip_registration_failed">Ошибка регистрации</string>
+    <string name="sip_registration_stopped">Фоновая регистрация остановлена</string>
+    <string name="sip_settings_failed">Не удалось обновить SIP-аккаунты</string>
+    <string name="sip_call">SIP-вызов</string>
+    <string name="sip_dialpad_action">SIP</string>
+    <string name="sip_call_target">SIP-адрес или номер</string>
+    <string name="sip_call_account">Аккаунт вызова</string>
+    <string name="sip_call_setup_required">Добавьте и включите SIP-аккаунт, чтобы совершить этот вызов.</string>
+    <string name="sip_call_failed">Не удалось соединить SIP-вызов. Проверьте аккаунт и сеть.</string>
+    <string name="sip_emergency_use_phone">Для экстренных вызовов используйте обычную кнопку вызова.</string>
+    <string name="sip_microphone_needed">Разрешите доступ к микрофону для SIP-вызовов.</string>
+    <string name="sip_background_service_description">Поддерживает регистрацию включённых пользователем SIP-аккаунтов для входящих вызовов.</string>
+</resources>

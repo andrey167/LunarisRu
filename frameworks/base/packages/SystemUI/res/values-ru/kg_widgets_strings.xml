@@ -13,4 +13,5 @@
 
     <string name="lockscreen_notification_stack_expand">Развернуть уведомления</string>
     <string name="lockscreen_notification_stack_collapse">Свернуть уведомления</string>
+    <string name="lockscreen_notification_stack_show_less">Свернуть</string>
 </resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_blur_rim_category">Стеклянный кант</string>
+    <string name="system_blur_rim_title">Включить стеклянный кант</string>
+    <string name="system_blur_rim_summary">Добавлять мягкую подсветку краёв для поверхностей с размытием системы и лаунчера</string>
+    <string name="system_blur_rim_style_title">Стиль канта</string>
+    <string name="system_blur_rim_color_title">Цвет канта</string>
+    <string name="system_blur_rim_strength_title">Общая яркость</string>
+    <string name="system_blur_rim_top_title">Яркость верхнего края</string>
+    <string name="system_blur_rim_bottom_title">Яркость нижнего края</string>
+    <string name="system_blur_rim_side_title">Яркость боковых краёв</string>
+    <string name="system_blur_rim_width_title">Толщина края</string>
+    <string name="system_blur_rim_depth_title">Глубина свечения</string>
+    <string name="system_blur_rim_glow_title">Яркость свечения</string>
+    <string name="system_blur_rim_corner_width_title">Толщина в углах</string>
+    <string name="system_blur_rim_corner_width_summary" formatted="false">Меньшие значения делают углы тоньше; 100% сохраняет равномерную толщину</string>
+    <string name="system_blur_rim_corner_brightness_title">Яркость в углах</string>
+    <string name="system_blur_rim_taper_title">Сужение в углах</string>
+    <string name="system_blur_rim_taper_summary">Большие значения сильнее концентрируют сужение в углах</string>
+    <string name="system_blur_rim_light_angle_title">Угол освещения</string>
+    <string name="system_blur_rim_light_intensity_title">Интенсивность основного света</string>
+    <string name="system_blur_rim_opposite_intensity_title">Отражение на противоположном крае</string>
+    <string name="system_blur_rim_light_angle_range_title">Разброс света</string>
+    <string name="system_blur_rim_glass_edge_width_title">Глубина фаски стекла</string>
+    <string name="system_blur_rim_glass_edge_pow_title">Резкость края</string>
+    <string name="system_blur_rim_glass_edge_pow_summary">Большие значения смещают блик ближе к внешнему краю</string>
+    <string name="system_blur_rim_liquid_refraction_title">Жидкое преломление</string>
+    <string name="system_blur_rim_liquid_refraction_summary">Искажает фон вдоль изогнутой стеклянной границы</string>
+    <string name="system_blur_rim_liquid_bevel_width_title">Ширина фаски преломления</string>
+    <string name="system_blur_rim_liquid_chroma_title">Хроматическая дисперсия края</string>
+    <string name="system_blur_rim_liquid_chroma_summary">Добавляет призматическое разделение RGB на преломляющих краях</string>
+
+    <!-- System blur live preview and current values UI -->
+    <string name="system_blur_preview_title">Предпросмотр размытия</string>
+    <string name="system_blur_preview_description">Предпросмотр системного размытия, оттенка и стеклянного канта в реальном времени</string>
+    <string name="system_blur_preview_use_light_backdrop">Светлый фон</string>
+    <string name="system_blur_preview_use_dark_backdrop">Тёмный фон</string>
+    <string name="system_blur_preview_values_button">Значения и тест</string>
+    <string name="system_blur_preview_dialog_title">Текущие значения размытия</string>
+    <string name="system_blur_preview_copy">Копировать</string>
+    <string name="system_blur_preview_copied">Значения размытия скопированы в буфер обмена</string>
+    <string name="system_blur_preview_reset_rim">Сбросить кант</string>
+    <string name="system_blur_preview_rim_reset_done">Параметры стеклянного канта сброшены к значениям по умолчанию</string>
+    <string name="system_blur_preview_state_on">Вкл.</string>
+    <string name="system_blur_preview_state_off">Выкл.</string>
+    <string name="system_blur_preview_default_label">По умолчанию</string>
+    <string name="system_blur_preview_disabled_label">Отключено</string>
+</resources>

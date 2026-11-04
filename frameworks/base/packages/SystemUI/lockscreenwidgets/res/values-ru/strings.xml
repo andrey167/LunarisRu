@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_widgets_title">Виджеты приложений</string>
+    <string name="app_widgets_summary">Добавляйте виджеты приложений под часы и встроенные виджеты.</string>
+    <string name="app_widgets_add">Добавить виджет</string>
+    <string name="app_widgets_edit">Изменить виджеты</string>
+    <string name="app_widgets_done">Готово</string>
+    <string name="app_widgets_remove">Удалить</string>
+    <string name="app_widgets_remove_widget">Удалить виджет</string>
+    <string name="app_widgets_close">Закрыть</string>
+    <string name="app_widgets_dimensions">%1$d × %2$d</string>
+    <string name="app_widgets_configure">Настроить</string>
+    <string name="app_widgets_selected">Добавленные виджеты</string>
+    <string name="app_widgets_size">Размер</string>
+    <string name="app_widgets_position">Положение</string>
+    <string name="app_widgets_position_value">Столбец %1$d, строка %2$d</string>
+    <string name="app_widgets_empty">Виджеты приложений не добавлены</string>
+    <string name="app_widgets_select">Выберите виджет, чтобы изменить его размер, переместить или удалить.</string>
+    <string name="app_widgets_unavailable">Виджет недоступен</string>
+    <string name="app_widgets_failed">Не удалось обновить виджет. Повторите попытку.</string>
+    <string name="app_widgets_host_unavailable">Не удалось подключиться к виджетам приложений на экране блокировки.</string>
+    <string name="app_widgets_retry">Повторить</string>
+    <string name="app_widgets_no_space">Для этого виджета нет места. Сначала измените размер или удалите другой виджет.</string>
+    <string name="app_widgets_no_providers">Совместимые виджеты не установлены</string>
+    <string name="app_widgets_provider_size">%1$s · %2$d × %3$d</string>
+</resources>

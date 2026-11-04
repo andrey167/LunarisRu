@@ -31,6 +31,12 @@
     <string name="setup_description">Все активные стили в одном месте.</string>
     <string name="current_component_source">Сейчас используется: %s</string>
     <string name="explore_themes">Изучить темы</string>
+    <string name="icon_override_title">Wi-Fi и сигнал сети</string>
+    <string name="icon_override_description">Применяется ко всем системным наборам значков. Стили Wi-Fi и сигнала сети, выбранные вами вручную, всегда сохраняются.</string>
+    <string name="override_wifi_icon">Переопределять значок Wi-Fi</string>
+    <string name="override_wifi_icon_summary">Разрешить системным наборам значков заменять значок Wi-Fi</string>
+    <string name="override_signal_icon">Переопределять значок сигнала сети</string>
+    <string name="override_signal_icon_summary">Разрешить системным наборам значков заменять значок сигнала сети</string>
     <string name="navbar_styles_title">Стиль панели навигации</string>
     <string name="navbar_styles_description">Выберите внешний вид для кнопок «Назад», «Домой» и «Недавние». Нажмите на стиль, чтобы применить его.</string>
     <string name="navbar_navigation_hint">Видимо при навигации с помощью 3 кнопок.</string>
