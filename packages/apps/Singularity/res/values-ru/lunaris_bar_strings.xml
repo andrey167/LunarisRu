@@ -103,6 +103,8 @@
     <string name="lunaris_bar_fahrenheit">Использовать Фаренгейты</string>
     <string name="lunaris_bar_fan">Вентилятор</string>
     <string name="lunaris_bar_features">События</string>
+    <string name="lunaris_bar_hide_notification_content_on_lockscreen">Скрывать содержимое уведомлений на экране блокировки</string>
+    <string name="lunaris_bar_hide_notification_content_on_lockscreen_summary">Показывать только значок приложения и число уведомлений, когда устройство заблокировано.</string>
     <string name="lunaris_bar_filled">Заполненный</string>
     <string name="lunaris_bar_flashlight">Фонарик</string>
     <string name="lunaris_bar_flower">Цветок</string>

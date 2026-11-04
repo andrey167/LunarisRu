@@ -24,7 +24,7 @@
     <string name="quick">Быстрая оптимизация</string>
     <string name="deep">Глубокая оптимизация</string>
     <string name="quick_detail">Продвинутая оптимизация dexopt на основе использования и обслуживание хранилища Android. Длительность зависит от ваших приложений и устройства.</string>
-    <string name="deep_detail" formatted="false">Полная компиляция приложений, обслуживание хранилища и сжатие zRAM. Требует больше времени, энергии и места на диске. Требуется подключение к зарядке или уровень заряда выше 25%.</string>
+<string name="deep_detail" formatted="false">Расширенный dexopt на основе использования, обслуживание хранилища и сжатие zRAM.</string>
     <string name="actions">Отдельные оптимизации</string>
     <string name="main_maintenance">Основное обслуживание</string>
     <string name="other_tools">Другие инструменты оптимизации</string>
@@ -40,12 +40,13 @@
     <string name="cancel_detail">Отмена прерывает предстоящую работу. Запрос к кэшу или хранилищу, уже принятый Android, может завершиться в фоновом режиме.</string>
     <string name="last_report">Последний завершенный отчет</string>
     <string name="scope_note">Только пользователь-владелец. Личные файлы и данные приложений сохраняются. Свободная память и покрытие компиляцией не являются оценками состояния здоровья устройства.</string>
-    <string name="deep_warning" formatted="false">Полная компиляция требует подключения к зарядке или уровня заряда батареи выше 25% и может занять много времени. Это может использовать дополнительное хранилище; компиляция остановится перед следующим приложением, если устройство отключено от зарядки и заряд упадет до 25% или устройство станет слишком горячим.</string>
+    <string name="deep_warning" formatted="false">Компиляция в режиме «Speed» требует подключения к зарядке или уровня заряда выше 25% и может занять много времени. Она может занять дополнительное место в хранилище; компиляция остановится перед следующим приложением, если устройство не на зарядке и заряд снизится до 25% либо устройство слишком нагреется.</string>
     <string name="confirm_detail">Будут выполнены только выбранные действия. Вы можете покинуть этот экран и вернуться позже, чтобы отслеживать прогресс.</string>
     <string name="start">Начать обслуживание</string>
     <string name="go_back">Назад</string>
     <string name="hide_options">Скрыть параметры</string>
     <string name="configure">Настроить</string>
+    <string name="full_compile_detail">Выберите speed-profile для компиляции с использованием профилей приложений или speed для компиляции всех подходящих методов.</string>
     <string name="full_compile">Полная компиляция</string>
     <string name="cache_title">Очистка кэша приложений</string>
     <string name="trim_title">Обслуживание хранилища</string>
@@ -77,6 +78,8 @@
     <string name="compiled">Скомпилировано</string>
     <string name="choose_apps">Выбрать приложения</string>
     <string name="scan_apps">Сканировать приложения</string>
+    <string name="select_all">Выбрать все</string>
+    <string name="deselect_all">Снять выделение</string>
     <string name="cache_selected_count">Выбрано приложений: %1$d</string>
     <string name="select_cache_apps_first">Выберите хотя бы одно приложение перед запуском очистки кэша приложений.</string>
     <string name="app_cache_screen_detail">Размеры кэша измеряются для установленных приложений пользователя-владельца. Выберите только тот кэш приложений, который вы хотите включить в основное обслуживание.</string>
@@ -112,4 +115,30 @@
     <string name="resource_values">ЦП %1$.1f%% · ОЗУ %2$d МБ · %3$s</string>
     <string name="background">Фон</string>
     <string name="foreground">Передний план или сервис</string>
+    <string name="per_app_dexopt">Dexopt для приложений</string>
+    <string name="per_app_dexopt_detail">Выберите приложения и фильтр компилятора, затем отслеживайте ход компиляции.</string>
+    <string name="per_app_dexopt_screen_detail">Компиляция кода для выбранных приложений основного пользователя. Вы можете выйти с этого экрана и вернуться, пока компиляция продолжается.</string>
+    <string name="compilation_filter">Фильтр компиляции</string>
+    <string name="dexopt_filter_detail">ART может сохранить существующий код или изменить профильный фильтр при отсутствии пригодного профиля. Текущее состояние показывает установленный фильтр для APK и их ABI. Обновите список, чтобы увидеть изменения, внесённые Android.</string>
+    <string name="compile_selected">Скомпилировать выбранные приложения (%1$d)</string>
+    <string name="stop_compilation">Остановить компиляцию</string>
+    <string name="search_apps">Поиск по названию или пакету</string>
+    <string name="clear_search">Очистить поиск</string>
+    <string name="all_apps">Все приложения</string>
+    <string name="user_apps">Пользовательские</string>
+    <string name="system_apps">Системные</string>
+    <string name="refresh_dexopt_apps">Обновить приложения и состояние компиляции</string>
+    <string name="reading_compilation">Чтение состояния компиляции…</string>
+    <string name="dexopt_progress">Обработано приложений: %1$d из %2$d</string>
+    <string name="dexopt_visible_count">Показано приложений: %1$d</string>
+    <string name="select_visible">Выбрать показанные</string>
+    <string name="deselect_visible">Снять выбор с показанных</string>
+    <string name="no_matching_apps">Подходящих приложений нет.</string>
+    <string name="dexopt_scan_required">Обновите список, чтобы загрузить приложения с компилируемым кодом.</string>
+    <string name="dexopt_maintenance_active">Компиляция отдельных приложений будет доступна после завершения текущего фонового обслуживания.</string>
+    <string name="current_compilation">Текущее: %1$s · %2$s</string>
+    <string name="requested_compilation">Запрошено: %1$s · %2$s</string>
+    <string name="compilation_details">Сведения о компиляции</string>
+    <string name="mixed_compilation">Несколько фильтров</string>
+    <string name="not_compiled">Нет корректного скомпилированного кода для части APK или ABI</string>
 </resources>

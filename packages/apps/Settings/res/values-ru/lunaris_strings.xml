@@ -58,6 +58,16 @@
     <string name="doze_gesture_ambient_summary">Показывать экран блокировки в режиме Ambient вместо полного пробуждения экрана</string>
     <string name="gesture_wake_ambient">Показывать Ambient</string>
     <string name="gesture_wake">Полное пробуждение</string>
+    <!-- Lock screen display timeout -->
+    <string name="lockscreen_display_timeout_title">Тайм-аут экрана блокировки</string>
+    <string name="lockscreen_display_timeout_10s">10 секунд (по умолчанию)</string>
+    <string name="lockscreen_display_timeout_15s">15 секунд</string>
+    <string name="lockscreen_display_timeout_30s">30 секунд</string>
+    <string name="lockscreen_display_timeout_1m">1 минута</string>
+    <string name="lockscreen_display_timeout_2m">2 минуты</string>
+    <string name="lockscreen_display_timeout_5m">5 минут</string>
+    <string name="lockscreen_display_timeout_10m">10 минут</string>
+    <string name="lockscreen_display_timeout_30m">30 минут</string>
 
     <!-- Wake gestures haptics -->
     <string name="doze_gesture_vibrate_title">Виброотклик</string>
@@ -90,6 +100,15 @@
     <string name="app_volume">Громкость приложений</string>
     <string name="app_volume_title">Управление громкостью для каждого приложения</string>
     <string name="app_volume_summary">Показывать кнопку громкости приложений в диалоге громкости</string>
+
+    <!-- Volume steps -->
+    <string name="volume_steps_title">Ступени громкости</string>
+    <string name="volume_steps_summary">Управление точностью регулировки для каждого потока</string>
+    <string name="max_music_volume_title">Медиа</string>
+    <string name="max_call_volume_title">Вызовы</string>
+    <string name="max_alarm_volume_title">Будильники</string>
+    <string name="steps_unit">ступеней</string>
+
 
     <!-- Doze on double tap -->
     <string name="double_tap_title">Двойное касание</string>
@@ -150,10 +169,6 @@
     <string name="lunaris_processor_code_title">Процессор</string>
     <string name="lunaris_battery_type_title">Батарея</string>
     <string name="lunaris_screen_title">Экран</string>
-    <string name="lunaris_device_message">ICorn 10 Pro Max</string>
-    <string name="lunaris_processor_code_message">Chicken Nuggets® 52</string>
-    <string name="lunaris_battery_type_message">15000 мАч</string>
-    <string name="lunaris_screen_message">ЭЛТ-монитор (CRT) 24 Гц</string>
     <string name="lunaris_build_type">Тип пакета сборки</string>
 
     <!-- Data Usage Cycle -->
@@ -355,7 +370,7 @@
     <string name="power_insight_capacity_health">Здоровье емкости</string>
     <string name="power_insight_cycle_count">Количество циклов</string>
     <string name="power_insight_cycle_health">Износ по циклам</string>
-    <string name="power_insight_health_weighting_note">Рассчитывается как 70% емкости + 30% циклов.</string>
+    <string name="power_insight_health_weighting_note">Рассчитывается как 70%% емкости + 30%% циклов.</string>
     <string name="power_insight_overall">Общее</string>
     <string name="power_insight_health_a11y">Общее состояние батареи <xliff:g id="percent" example="87">%1$d</xliff:g> процентов</string>
     <string name="power_insight_group_general">Общие</string>
@@ -417,4 +432,40 @@
     <!-- Backup -->
     <string name="local_app_backup_restore_title">Локальное резервное копирование и восстановление</string>
     <string name="local_app_backup_restore_summary">Сохранение APK-файлов и данных приложений в виде обычных tar-архивов во внутренней памяти</string>
+
+    <!-- Dark theme schedule option using the device light sensor. [CHAR LIMIT=40] -->
+    <string name="dark_ui_auto_mode_ambient">По датчику освещенности</string>
+    <!-- Dark theme summary when ambient light scheduling is selected. [CHAR LIMIT=NONE] -->
+    <string name="dark_ui_summary_auto_mode_ambient">Подстраивается под окружающее освещение при включённом экране</string>
+
+    <string name="battery_graph_last_day">Последние 24 часа</string>
+    <string name="battery_graph_last_week">Последние 7 дней</string>
+    <string name="battery_graph_screen_usage">Время экрана</string>
+    <string name="battery_graph_screen_on">Экран включён (активно)</string>
+    <string name="battery_graph_screen_off">Экран выключен (активно)</string>
+    <string name="battery_graph_since_reset">Использовано с последнего сброса</string>
+    <string name="battery_usage_breakdown_title_since_last_reset">Расход батареи с последнего сброса</string>
+    <string name="battery_graph_charging_hours">Часы зарядки</string>
+    <string name="battery_graph_hourly_screen_time">Время экрана по часам</string>
+    <string name="battery_graph_daily_screen_time">Время экрана по дням</string>
+    <string name="battery_graph_legend_on">Вкл.</string>
+    <string name="battery_graph_legend_off">Выкл.</string>
+    <string name="battery_graph_now">Сейчас</string>
+    <string name="battery_graph_loading">Загрузка истории батареи…</string>
+    <string name="battery_graph_empty">История батареи недоступна</string>
+    <string name="battery_graph_unavailable">—</string>
+    <string name="battery_graph_info_description">Об активном расходе батареи</string>
+    <string name="battery_graph_level_description">%1$s: %2$s</string>
+    <string name="battery_graph_activity_description">%1$s: экран включён %2$s, активно при выключенном экране %3$s</string>
+    <string name="battery_graph_minutes">%1$d мин</string>
+    <string name="battery_graph_hours">%1$d ч</string>
+    <string name="battery_graph_reset">Сбросить статистику батареи</string>
+    <string name="battery_graph_reset_title">Сбросить статистику батареи?</string>
+    <string name="battery_graph_reset_message">Это очистит график за последние 24 часа и статистику использования приложений. График за последние 7 дней сохранится. Новый расход будет записываться с этого момента.</string>
+    <string name="battery_graph_reset_confirm">Сбросить</string>
+    <string name="battery_graph_resetting">Сброс статистики батареи…</string>
+    <string name="battery_graph_reset_success">Статистика батареи сброшена</string>
+    <string name="battery_graph_reset_failed">Не удалось завершить сброс статистики батареи. Повторите попытку.</string>
+    <string name="battery_graph_usage_info_reset">Время активной работы от батареи с момента последнего сброса, включая время с включённым экраном и время бодрствования устройства с выключенным экраном. Сброс очищает график за последние 24 часа и статистику приложений, но сохраняет график за последние 7 дней.</string>
+
 </resources>
